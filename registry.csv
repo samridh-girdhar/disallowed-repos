@@ -1746,4 +1746,4 @@ repo,gridaco/grida,,reserved,01a2327c-e8ed-78c2-bc5c-f96d9239326a,2026-12-01T19:
 repo,simpleyyt/ai-manus,,reserved,01a23307-dbcb-7fd1-b2cc-64eb0a387438,2026-12-01T19:19:10Z,2026-12-02T19:19:10Z,Active creation reservation after Shipd inline admission.,https://github.com/Simpleyyt/ai-manus
 repo,autonomous-ai/lampos,,used,01a23307-d842-7c71-a957-d9e22ada2779,2026-12-01T21:01:30Z,,Verified local Olympus delivery under the owning Shipd draft.,https://github.com/autonomous-ai/lampOS
 repo,express-labs/pure-react-carousel,,reserved,olympus-new/repo-269,2026-12-01T20:46:15Z,2026-12-02T20:46:15Z,Active creation reservation for eligible repository.,https://github.com/express-labs/pure-react-carousel
-repo,phusion/passenger,,reserved,01a23359-47d9-7761-a0b1-054572d3a5cd,2026-12-01T20:46:31Z,2026-12-02T20:46:31Z,Shipd inline eligibility verified for repo-268,https://github.com/phusion/passenger
+repo,phusion/passenger,,used,01a23359-47d9-7761-a0b1-054572d3a5cd,2026-12-01T21:27:07Z,,Verified local four-file bundle for existing owning draft,https://github.com/phusion/passenger/tree/d6b88af18cb96c9c4d86ef32568219f6d4644f60
