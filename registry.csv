@@ -1320,7 +1320,7 @@ repo,xo/usql,,used,wave6-a-repo82-20261112,2026-11-11T22:15:33Z,,Locally verifie
 repo,beartype/beartype,,reserved,wave6-d-repo85-20261112,2026-11-11T21:48:26Z,2026-11-12T21:48:26Z,Reserved for local source review,https://github.com/beartype/beartype
 repo,lxml/lxml,,used,wave6-e-repo86-20261112,2026-11-11T23:24:51Z,,Locally verified bundle delivered for the existing lineage; no Shipd approval implied.,https://github.com/lxml/lxml
 repo,dalance/procs,,reserved,wave7-b-repo88-20261112,2026-11-12T10:04:50Z,2026-11-13T10:04:50Z,,https://github.com/dalance/procs
-repo,blevesearch/bleve,,reserved,this-chat-new-problem-20261205,2026-12-05T21:02:10.707662Z,2026-12-06T21:02:10.707662Z,Active creation reservation; warning-free inline admission confirmed.,https://github.com/blevesearch/bleve
+repo,blevesearch/bleve,,used,this-chat-new-problem-20261205,2026-12-05T23:22:34Z,,Verified local bundle delivered; hosted checks and solver calibration not run. Not a platform approval.,https://github.com/blevesearch/bleve
 repo,pygments/pygments,,note,wave7-c-20261112,2026-11-12T11:01:14Z,,Pinned Docker context excluded native tests; proof used unchanged ignore rules.,https://github.com/pygments/pygments/blob/156d85fdd18d34427fe893527e71da91dcfb0eb5/.dockerignore
 repo,wagtail/wagtail,,reserved,wave7-c-20261112,2026-11-12T11:01:14Z,2026-11-13T11:01:14Z,,https://github.com/wagtail/wagtail
 repo,executablebooks/markdown-it-py,,reserved,wave7-d-20261112,2026-11-12T11:17:49Z,2026-11-13T11:17:49Z,,https://github.com/executablebooks/markdown-it-py
