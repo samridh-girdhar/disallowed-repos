@@ -1877,3 +1877,4 @@ idea,javierbrea/eslint-plugin-boundaries,Share import-x version 3 resolver insta
 idea,axoniq/axonframework,Exact aliases on annotated command and query handlers (#5394 and #5395),used,repo-30-axonframework-01a27851,2026-12-15T06:49:37Z,,Verified local four-file delivery and exact Shipd draft upload.,https://github.com/AxonIQ/AxonFramework/issues/5394
 repo,openchamber/openchamber,,reserved,01a27851-800b-7d83-8abb-ca7b8d348521,2026-12-15T06:12:03+00:00,2026-12-16T06:12:03+00:00,Olympus task in progress,
 repo,wecode-ai/wegent,,reserved,01a27851-8cb0-7041-b94c-9ee4b1837778,2026-12-15T06:13:00Z,2026-12-16T06:13:00Z,Active creation reservation after Shipd inline admission.,https://github.com/wecode-ai/Wegent
+idea,transferwise/pipelinewise,mysql-time-postgres-interval,reserved,01a278fa-0527-7d02-abd2-cf8b209606cc,2026-12-15T09:21:56Z,2026-12-16T09:21:56Z,Distinct feature scope after Shipd inline admission.,https://github.com/transferwise/pipelinewise/issues/1390
