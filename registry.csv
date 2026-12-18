@@ -1943,7 +1943,7 @@ repo,mrlesk/groma.md,,reserved,repo-319-groma-20261218,2026-12-18T06:07:03Z,2026
 repo,rokartur/rscode,,reserved,olympus-repo-317-20261218,2026-12-18T06:07:03Z,2026-12-19T06:07:03Z,Shipd inline eligibility verified for assigned repository.,https://github.com/rokartur/rscode
 repo,saya-ch/dsh-mobile,,used,repo-318,2026-12-18T06:35:27Z,,Verified artifact delivery,https://github.com/saya-ch/dsh-mobile
 repo,elizaos/eliza,,used,olympus-repo-320-20261218,2026-12-18T06:40:43Z,,Verified Olympus task delivery.,https://github.com/elizaOS/eliza
-repo,yazelix/nova,,reserved,repo-321-yazelix-nova-20261218,2026-12-18T06:09:48Z,2026-12-19T06:09:48Z,Verified Shipd inline eligibility for assigned repository.,https://github.com/Yazelix/nova
+repo,yazelix/nova,,used,repo-321-yazelix-nova-20261218,2026-12-18T09:17:00Z,,Verified native bundle and exact saved draft with current hosted checks.,https://github.com/Yazelix/nova2026-12-18T06:09:48Z,2026-12-19T06:09:48Z,Verified Shipd inline eligibility for assigned repository.,https://github.com/Yazelix/nova
 idea,azure/azqr,offline effective scan plan,used,olympus-repo-310-20261218,2026-12-18T06:12:39Z,,Verified native bundle and exact saved draft readback.,https://github.com/Azure/azqr
 idea,mrlesk/backlog.md,Reword checklist items in place (issue 1051),used,repo-323-backlog-20261218,2026-12-18T07:48:00Z,,Native bundle verified and exact Shipd draft upload read back. Hosted checks in progress.,https://github.com/MrLesk/Backlog.md/issues/1051
 idea,naomiaro/waveform-playlist,daw-editor-selection-playback-1270,reserved,repo-324-waveform-playlist-20261218,2026-12-18T08:53:02Z,2026-12-19T08:53:02Z,Active distinct idea reservation after Shipd inline admission.,https://github.com/naomiaro/waveform-playlist/issues/1270
