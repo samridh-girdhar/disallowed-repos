@@ -1953,3 +1953,4 @@ idea,dependencytrack/dependency-track,group-scheduled-vulnerability-notification
 idea,saya-ch/dsh-mobile,mobile-task-progress-parallel-tool-lifecycle,reserved,repo-324,2026-12-18T18:34:51Z,2026-12-19T18:34:51Z,,https://github.com/saya-ch/dsh-mobile
 idea,rorkai/app-store-connect-cli,app-price-schedule-effective-timeline,reserved,olympus-repo-323-20261218,2026-12-18T19:05:33Z,2026-12-19T19:05:33Z,Distinct read-only app pricing timeline on the assigned repository.,https://github.com/rorkai/App-Store-Connect-CLI
 idea,rorkai/app-store-connect-cli,diff-ipa-bundle-metadata,reserved,olympus-repo-325-20261219,2026-12-18T19:35:20Z,2026-12-19T19:35:20Z,Distinct task scope on assigned repository.,https://github.com/rorkai/App-Store-Connect-CLI
+repo,ruvnet/ruflo,,reserved,repo-331-ruflo,2026-12-18T19:53:53Z,2026-12-19T19:53:53Z,Active creation reservation for eligible assigned repository.,https://github.com/ruvnet/ruflo
