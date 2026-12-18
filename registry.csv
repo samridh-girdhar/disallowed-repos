@@ -1941,7 +1941,7 @@ idea,azure/azqr,90-day service health coverage rollup,used,olympus-repo-310-2026
 idea,axoniq/axonframework,Reflection-free event decorator composition and automatic publish tracing (#5311),used,axonframework-repo-3-20261218,2026-12-18T06:03:45Z,,Verified native four-file delivery and exact owner draft upload.,https://github.com/AxonIQ/AxonFramework/issues/5311
 repo,mrlesk/groma.md,,reserved,repo-319-groma-20261218,2026-12-18T06:07:03Z,2026-12-19T06:07:03Z,Active creation reservation for the assigned Groma repository.,https://github.com/MrLesk/groma.md
 repo,rokartur/rscode,,reserved,olympus-repo-317-20261218,2026-12-18T06:07:03Z,2026-12-19T06:07:03Z,Shipd inline eligibility verified for assigned repository.,https://github.com/rokartur/rscode
-repo,saya-ch/dsh-mobile,,reserved,repo-318,2026-12-18T06:07:56Z,2026-12-19T06:07:56Z,,https://github.com/saya-ch/dsh-mobile
+repo,saya-ch/dsh-mobile,,used,repo-318,2026-12-18T06:35:27Z,,Verified artifact delivery,https://github.com/saya-ch/dsh-mobile
 repo,elizaos/eliza,,reserved,olympus-repo-320-20261218,2026-12-18T06:08:12Z,2026-12-19T06:08:12Z,Shipd inline admission verified for assigned Olympus task.,https://github.com/elizaOS/eliza
 repo,yazelix/nova,,reserved,repo-321-yazelix-nova-20261218,2026-12-18T06:09:48Z,2026-12-19T06:09:48Z,Verified Shipd inline eligibility for assigned repository.,https://github.com/Yazelix/nova
 idea,azure/azqr,offline effective scan plan,used,olympus-repo-310-20261218,2026-12-18T06:12:39Z,,Verified native bundle and exact saved draft readback.,https://github.com/Azure/azqr
