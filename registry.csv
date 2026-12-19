@@ -1973,3 +1973,4 @@ idea,apmantza/pi-lens,turn-state-durable-worklist-integrity,reserved,olympus-rep
 idea,prisma/studio,clipboard-csv-tsv-staged-inserts,used,olympus-repo-342-20261219,2026-12-19T07:52:52Z,,Clipboard row insertion bundle verified locally and uploaded to its Olympus draft.,https://github.com/prisma/studio/issues/604
 idea,azure/azqr,reliable tenant and management group subscription discovery,used,olympus-repo-342-azqr,2026-12-19T08:05:23Z,,Verified native four-file bundle and exact saved draft readback. Platform checks pending.,https://github.com/azure/azqr
 idea,saya-ch/dsh-mobile,mobile-overlay-keyboard-focus,reserved,repo-341,2026-12-19T08:25:08Z,2026-12-20T08:25:08Z,Assigned repeat scope,https://github.com/saya-ch/dsh-mobile
+idea,open-mercato/open-mercato,lazy-queue-worker-fleet-bounds,reserved,repo-342,2026-12-19T08:26:37Z,2026-12-20T08:26:37Z,Opt-in CLI lazy queue worker fleet bounds,https://github.com/open-mercato/open-mercato/issues/2971
