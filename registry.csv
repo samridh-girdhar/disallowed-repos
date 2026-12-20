@@ -2017,3 +2017,4 @@ idea,datadog/dd-trace-java,Per-rule rate limits for trace sampling,reserved,dd-t
 idea,saya-ch/dsh-mobile,mobile-docked-panel-resize-accessibility,reserved,repo-350-dsh-mobile-20261220,2026-12-20T21:22:04Z,2026-12-21T21:22:04Z,Active distinct task reservation.,https://github.com/saya-ch/dsh-mobile
 idea,transferwise/pipelinewise,postgres-schema-table-globs,reserved,01a29552-aed7-7d02-b11e-cc6f2963e35e,2026-12-20T21:23:53Z,2026-12-21T21:23:53Z,Active reservation for PostgreSQL schema-level discovered table selection.,https://github.com/transferwise/pipelinewise/issues/188
 repo,bowenliang123/dsh-context,,reserved,windows-repo-1-dsh-context,2026-12-20T21:24:06Z,2026-12-21T21:24:06Z,Assigned repository cleared Shipd admission.,https://github.com/bowenliang123/dsh-context
+repo,testng-team/testng,,reserved,windows-repo-5-testng,2026-12-20T21:24:43Z,2026-12-21T21:24:43Z,Assigned repository task in progress,https://github.com/testng-team/testng
