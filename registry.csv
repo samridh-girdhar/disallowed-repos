@@ -2105,7 +2105,7 @@ repo,spring-projects/spring-graphql,,reserved,spring-graphql-repo-52-7cc63f5d,20
 repo,google-pytorch/torch_tpu,,reserved,torch-tpu-repo-368-d82a2a82,2026-12-21T12:03:55Z,2026-12-22T12:03:55Z,Active assigned Olympus task after repository admission.,https://github.com/google-pytorch/torch_tpu
 repo,phuryn/claude-usage,,reserved,claude-usage-repo-53-20261221,2026-12-21T12:04:45Z,2026-12-22T12:04:45Z,Assigned Olympus task after Shipd repository admission.,https://github.com/phuryn/claude-usage
 idea,event-driven-io/pongo,aggregate-unwind,reserved,pongo-win-20261221-repo-16,2026-12-21T12:04:06Z,2026-12-22T12:04:06Z,Distinct aggregation array expansion scope after live admission.,https://github.com/event-driven-io/Pongo
-repo,openclaw/acpx,,reserved,acpx-repo-51-d4fd0afb-518e-4bd3-bf4c-95ec70dfbb05,2026-12-21T12:05:06Z,2026-12-22T12:05:06Z,Active Olympus creation reservation.,https://github.com/openclaw/acpx
+repo,openclaw/acpx,,note,acpx-repo-51-d4fd0afb-518e-4bd3-bf4c-95ec70dfbb05,2026-12-21T18:23:47Z,,Olympus creation handback before qualification. Reservation released.,https://github.com/openclaw/acpx
 repo,actualbudget/actual,,reserved,olympus-actual-repo-58-20261221,2026-12-21T12:17:33Z,2026-12-22T12:17:33Z,Active creation reservation for assigned Actual Budget draft.,https://github.com/actualbudget/actual
 repo,capitalone/datacompy,,reserved,repo-56-datacompy-92ea5de8e8,2026-12-21T12:17:47Z,2026-12-22T12:17:47Z,Active creation reservation for assigned repository.,https://github.com/capitalone/datacompy
 repo,FasterXML/jackson-core,,reserved,jackson-core-repo-61,2026-12-21T12:17:53Z,2026-12-22T12:17:53Z,Active creation reservation for an assigned candidate.,https://github.com/FasterXML/jackson-core
