@@ -2144,3 +2144,4 @@ idea,actualbudget/actual,reconcile-through-statement-date,reserved,olympus-actua
 idea,zloirock/core-js,utf8-textencoder-textdecoder-926,used,repo-383-core-js-a1dfd05,2026-12-22T10:43:52Z,,Verified bundle delivered.,https://github.com/zloirock/core-js/issues/926
 idea,zloirock/core-js,json-stack-safe-lossless-roundtrip,used,repo-383-core-js-a1dfd05,2026-12-22T11:04:58Z,,Verified bundle delivered.,https://github.com/zloirock/core-js/blob/a1dfd05c5bd79282edffd9ebf43e8f8feb1bc671/packages/core-js/modules/es.json.parse.js
 idea,zloirock/core-js,builder-dependency-audit,used,repo-384-core-js-dd9d363,2026-12-22T12:42:29Z,,Verified bundle delivered.,https://github.com/zloirock/core-js/tree/master/packages/core-js-builder
+repo,shcherbak-ai/contextgem,,reserved,windows-dec22-beta-repo-19-contextgem,2026-12-22T13:04:16Z,2026-12-23T13:04:16Z,Assigned document page selection and serialization task at 2162f033.,https://github.com/shcherbak-ai/contextgem
