@@ -2228,3 +2228,4 @@ idea,openclaw/discrawl,utc-daily-historical-guild-trends,reserved,olympus-discra
 repo,duckdb/dbt-duckdb,,note,olympus-dbt-duckdb-repo-125-76a01e392290,2026-12-23T20:23:39Z,,Assigned creation stopped before the Orion sequence-length gate.,https://github.com/duckdb/dbt-duckdb
 repo,marcus/nightshift,,reserved,nightshift-repo-127-20261223,2026-12-23T19:13:51Z,2026-12-24T19:13:51Z,Active Olympus creation reservation for assigned eligible repository.,https://github.com/marcus/nightshift
 repo,copier-org/copier,,reserved,repo-129-copier-20261223,2026-12-23T19:14:18.370217+00:00,2026-12-24T19:14:18.370217+00:00,Active Olympus assignment,https://github.com/copier-org/copier
+idea,henrydaum/second-brain,Compare saved workspace backups and preview text changes,reserved,repo-96-second-brain-20261223,2026-12-24T05:32:44Z,2026-12-25T05:32:44Z,Reopened same assigned read-only backup comparison scope.,https://github.com/henrydaum/second-brain
