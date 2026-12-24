@@ -2230,3 +2230,4 @@ repo,marcus/nightshift,,reserved,nightshift-repo-127-20261223,2026-12-23T19:13:5
 repo,copier-org/copier,,used,repo-129-copier-20261223,2026-12-24T13:17:33.925917+00:00,,Locally verified task bundle delivered and saved as a draft. No submission.,https://github.com/copier-org/copier
 repo,foambubble/foam,,reserved,olympus-bookmyhost-repo-122-foam-20261223,2026-12-24T12:41:37Z,2026-12-25T12:41:37Z,Active reservation for a revision of the existing assigned Foam task.,https://github.com/foambubble/foam
 repo,rapi-doc/rapidoc,,used,hostinger-repo-27-01a2a915,2026-12-24T18:40:13Z,,Verified native bundle and exact Shipd draft upload.,https://github.com/rapi-doc/RapiDoc/issues/1125
+idea,prisma/studio,postgres-cascade-delete-preview,reserved,bookmyhost-006-prisma-studio-repo-131,2026-12-24T18:41:59Z,2026-12-25T18:41:59Z,Active assigned Studio task following live repository admission.,https://github.com/prisma/studio
