@@ -2440,3 +2440,4 @@ idea,microsoft/verona,floating-point-literal-separators,reserved,01a2adb8-514b-7
 idea,openenv/openenv,opt-in-nested-rubric-score-breakdown,reserved,01a2adb8-4f3c-7fe0-a780-49c4de475b02,2026-12-25T15:03:46Z,2026-12-26T15:03:46Z,Assigned OpenEnv idea reserved.,https://github.com/openenv/OpenEnv
 idea,prefecthq/fastmcp,opt-in-nested-parameter-search,reserved,01a2adbf-feec-7af1-a934-bcb59905b215,2026-12-25T15:11:25Z,2026-12-26T15:11:25Z,Assigned distinct scope.,https://github.com/PrefectHQ/fastmcp
 idea,bruin-data/bruin,bounded-shortest-lineage-path,reserved,01a2adbf-fa5d-71d3-b752-6c089ec1ad46,2026-12-25T15:11:33Z,2026-12-26T15:11:33Z,Assigned distinct pipeline-local lineage CLI scope.,https://github.com/bruin-data/bruin
+idea,the-vibe-company/companion,quoted-agent-memory-search,reserved,01a2adc0-012c-7fd2-a0b9-9fd24c36faa1,2026-12-25T15:11:43Z,2026-12-26T15:11:43Z,Distinct assigned Olympus scope,https://github.com/The-Vibe-Company/companion
