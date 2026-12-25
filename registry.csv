@@ -2495,3 +2495,4 @@ idea,backblaze/b2_command_line_tool,reviewed-prefix-restore,reserved,01a2af02-1d
 idea,hydro13/tandem-browser,persistent-site-mute-per-workspace,reserved,01a2af02-13fd-7fa1-86cc-5829cb14f595,2026-12-25T21:03:39Z,2026-12-26T21:03:39Z,Remember mute and unmute for an exact site hostname in the selected workspace.,https://github.com/hydro13/tandem-browser
 idea,phusion/passenger,coordinated-file-descriptor-log-reopen,reserved,01a2af02-2fa9-7c43-9b81-2e5582f051f3,2026-12-25T21:04:15+00:00,2026-12-26T21:04:15+00:00,Coordinated live file descriptor log rotation,https://github.com/phusion/passenger/tree/75373794a48c01983da184d0a745c44c275acde3
 
+idea,openchamber/openchamber,queued-follow-up-delivery-after-upstream-response-loss,reserved,01a2af02-019d-7c93-b684-0647e291bc62,2026-12-25T21:04:50+00:00,2026-12-26T21:04:50+00:00,Assigned distinct Olympus scope. Saved repository URL verified using the configured VM MCP.,https://github.com/openchamber/openchamber
