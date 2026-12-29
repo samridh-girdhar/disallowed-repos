@@ -2741,7 +2741,6 @@ repo,microsoft/waza,,blocked,01a2bf43-1d00-7b21-a18c-dfcd75c9253e,2026-12-29T02:
 idea,haris-musa/excel-mcp-server,copy-range-conditional-formatting-and-data-validation,used,local-repo-45-kh75h9g2,2026-12-29T04:09:35Z,,Copy cell rules with a pasted range,https://github.com/haris-musa/excel-mcp-server
 idea,janosmiko/lfk,log-top-row-live-lines,reserved,01a2bf49-f91b-7981-81ca-3be2dbb69bbe,2026-12-29T05:04:02+00:00,2026-12-30T05:04:02+00:00,Inspect the live lines contributing to a Log Top row.,https://github.com/janosmiko/lfk
 idea,werf/werf,update-include-pins-by-destination,reserved,01a2bf4a-b23c-7341-bb01-e13295c17a7c,2026-12-29T05:04:24Z,2026-12-30T05:04:24Z,Update include pins by destination.,https://github.com/werf/werf
-idea,vercel-labs/vgpu,managed-runtime-storage-arrays,reserved,01a2bf4a-8c3a-78e2-b8fa-c106900ab58c,2026-12-29T05:11:39Z,2026-12-30T05:11:39Z,,https://github.com/vercel-labs/vgpu
 repo,prefecthq/prefect,,reserved,01a2bf4b-4d0d-7610-aa66-c273d12b400f,2026-12-29T05:12:20Z,2026-12-30T05:12:20Z,Active Olympus task.,https://github.com/PrefectHQ/prefect
 repo,romeerez/orchid-orm,,reserved,01a2bf4b-34de-75e1-958b-30bc87beb415,2026-12-29T05:12:46Z,2026-12-30T05:12:46Z,Active Olympus task.,https://github.com/romeerez/orchid-orm
 idea,pymc-labs/causalpy,save-and-reopen-fitted-experiments,reserved,01a2bf4a-d8b0-7ca2-86b9-16cffab66d43,2026-12-29T05:13:00Z,2026-12-30T05:13:00Z,,https://github.com/pymc-labs/CausalPy
@@ -2754,3 +2753,4 @@ idea,weftcut/weftcut,slide-clip-between-neighbours,reserved,01a2bf4a-a619-71e2-8
 idea,ffroliva/gflow-cli,stacked-branch-cleanup-preview-safety,used,01a2ba59-9d07-71b0-8bf9-f5a356056189,2026-12-29T06:16:17Z,,Verified Olympus scope.,https://github.com/ffroliva/gflow-cli
 idea,shcherbak-ai/contextgem,overlapping-concept-chunks-preserve-occurrences,reserved,01a2ba59-e8c9-7553-8536-76ec45224781,2026-12-29T06:32:57Z,2026-12-30T06:32:57Z,Document concept extraction with overlapping paragraph windows.,https://github.com/shcherbak-ai/contextgem
 idea,phuryn/claude-usage,resumed-message-usage-across-midnight,reserved,01a2a3a8-3a20-7050-a44f-185c6d8381ff,2026-12-29T07:24:19Z,2026-12-30T07:24:19Z,Reconcile daily and session counts for repeated message snapshots.,https://github.com/phuryn/claude-usage
+idea,vercel-labs/vgpu,managed-runtime-storage-arrays,used,01a2bf4a-8c3a-78e2-b8fa-c106900ab58c,2026-12-29T11:54:06Z,,,https://github.com/vercel-labs/vgpu
