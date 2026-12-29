@@ -2754,3 +2754,4 @@ idea,modelscope/ms-swift,resume-stateful-callbacks-in-v5-supervised-training,res
 idea,gridaco/grida,svg-inline-textpath-editing,reserved,01a2bf4a-ff48-7471-8ef9-4ca317d3eeb8,2026-12-29T05:13:10Z,2026-12-30T05:13:10Z,,https://github.com/gridaco/grida/issues/839
 idea,keploy/keploy,normalize-stale-recording-guard,reserved,01a2bf4a-cc64-7243-98c7-b06bd50f03e2,2026-12-29T05:14:38Z,2026-12-30T05:14:38Z,Check edited recordings before normalizing a test set.,https://github.com/keploy/keploy
 idea,openai/openai-agents-js,pause-streamed-run-after-current-turn,reserved,01a2bf4a-e527-7fb3-bbcd-aaae7def2f5f,2026-12-29T05:14:51Z,2026-12-30T05:14:51Z,Pause a live run at the end of the current turn.,https://github.com/openai/openai-agents-js
+idea,open-telemetry/opentelemetry-go,release-sdk-meter,reserved,01a2bf4a-6f08-7aa2-b70d-44aa8cd84ef5,2026-12-29T05:22:16Z,2026-12-30T05:22:16Z,Assigned repository.,https://github.com/open-telemetry/opentelemetry-go/issues/9864
