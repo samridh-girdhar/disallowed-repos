@@ -2761,3 +2761,4 @@ idea,tsedio/tsed,coalesce-service-and-get-cache-misses,reserved,01a2c3bb-79d4-70
 idea,fastled/fastled,continuous-dashed-stroke-paths,reserved,01a2c3bb-0c99-72f0-83c2-1afc365ecf1d,2026-12-29T21:38:46Z,2026-12-30T21:38:46Z,Assigned repository.,https://github.com/FastLED/FastLED
 idea,werf/werf,explain-stage-rebuilds,reserved,01a2c3bb-5b1a-73a2-88f2-559a743fda56,2026-12-29T21:38:50Z,2026-12-30T21:38:50Z,Explain stage rebuilds in build reports.,https://github.com/werf/werf/issues/4138
 idea,foundationdb/fdb-record-layer,select-distinct-pagination,reserved,01a2c3bb-50da-7cf3-9297-100653eb0c4b,2026-12-29T21:38:57Z,2026-12-30T21:38:57Z,Honor SELECT DISTINCT across SQL result pages.,https://github.com/FoundationDB/fdb-record-layer/issues/4305
+idea,yazelix/nova,preserve-linked-dotfiles-in-yzx-config,reserved,01a2c3bb-469b-7100-9d54-04a176049433,2026-12-29T21:39:03Z,2026-12-30T21:39:03Z,Preserve dotfile symlinks during config edits.,https://github.com/yazelix/nova
