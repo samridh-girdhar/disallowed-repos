@@ -2739,7 +2739,6 @@ idea,haris-musa/excel-mcp-server,copy-range-conditional-formatting-and-data-vali
 idea,janosmiko/lfk,log-top-row-live-lines,used,01a2bf49-f91b-7981-81ca-3be2dbb69bbe,2026-12-29T21:07:21+00:00,,Inspect the live lines contributing to a Log Top row.,https://github.com/janosmiko/lfk
 idea,werf/werf,update-include-pins-by-destination,used,01a2bf4a-b23c-7341-bb01-e13295c17a7c,2026-12-29T16:20:47Z,,Update include pins by destination.,https://github.com/werf/werf
 repo,prefecthq/prefect,,reserved,01a2bf4b-4d0d-7610-aa66-c273d12b400f,2026-12-29T05:12:20Z,2026-12-30T05:12:20Z,Active Olympus task.,https://github.com/PrefectHQ/prefect
-repo,romeerez/orchid-orm,,reserved,01a2bf4b-34de-75e1-958b-30bc87beb415,2026-12-29T05:12:46Z,2026-12-30T05:12:46Z,Active Olympus task.,https://github.com/romeerez/orchid-orm
 idea,pymc-labs/causalpy,save-and-reopen-fitted-experiments,used,01a2bf4a-d8b0-7ca2-86b9-16cffab66d43,2026-12-29T21:28:10Z,,,https://github.com/pymc-labs/CausalPy
 idea,modelscope/ms-swift,resume-stateful-callbacks-in-v5-supervised-training,reserved,01a2bf4a-f2ad-7e30-bade-525146674855,2026-12-29T05:13:07Z,2026-12-30T05:13:07Z,Distinct v5 callback checkpoint and restore scope.,https://github.com/modelscope/ms-swift/tree/cf97376c0f7b5f110d81e77797574000d97017ea
 idea,keploy/keploy,normalize-stale-recording-guard,used,01a2bf4a-cc64-7243-98c7-b06bd50f03e2,2026-12-29T18:14:56Z,,Check edited recordings before normalizing a test set.,https://github.com/keploy/keploy
