@@ -2736,7 +2736,7 @@ repo,memexgarden/memex,,used,01a2bf43-15ee-7991-a8e7-abdf9f876c26,2026-12-29T16:
 idea,emanuele-web04/synara,keep-startup-events-during-provider-handoffs,used,01a2bf4a-98df-7121-a255-62ca9a104881,2026-12-29T06:09:58Z,,Keep startup events during provider handoffs.,https://github.com/Emanuele-web04/synara/issues/2834
 repo,microsoft/waza,,blocked,01a2bf43-1d00-7b21-a18c-dfcd75c9253e,2026-12-29T02:13:53Z,,Shipd Repository Compliance rejected this repository for submissions despite passing the individual project checks.,https://github.com/microsoft/waza
 idea,haris-musa/excel-mcp-server,copy-range-conditional-formatting-and-data-validation,used,local-repo-45-kh75h9g2,2026-12-29T04:09:35Z,,Copy cell rules with a pasted range,https://github.com/haris-musa/excel-mcp-server
-idea,janosmiko/lfk,log-top-row-live-lines,reserved,01a2bf49-f91b-7981-81ca-3be2dbb69bbe,2026-12-29T05:04:02+00:00,2026-12-30T05:04:02+00:00,Inspect the live lines contributing to a Log Top row.,https://github.com/janosmiko/lfk
+idea,janosmiko/lfk,log-top-row-live-lines,used,01a2bf49-f91b-7981-81ca-3be2dbb69bbe,2026-12-29T21:07:21+00:00,,Inspect the live lines contributing to a Log Top row.,https://github.com/janosmiko/lfk
 idea,werf/werf,update-include-pins-by-destination,used,01a2bf4a-b23c-7341-bb01-e13295c17a7c,2026-12-29T16:20:47Z,,Update include pins by destination.,https://github.com/werf/werf
 repo,prefecthq/prefect,,reserved,01a2bf4b-4d0d-7610-aa66-c273d12b400f,2026-12-29T05:12:20Z,2026-12-30T05:12:20Z,Active Olympus task.,https://github.com/PrefectHQ/prefect
 repo,romeerez/orchid-orm,,reserved,01a2bf4b-34de-75e1-958b-30bc87beb415,2026-12-29T05:12:46Z,2026-12-30T05:12:46Z,Active Olympus task.,https://github.com/romeerez/orchid-orm
