@@ -2755,3 +2755,4 @@ idea,openai/openai-agents-js,pause-streamed-run-after-current-turn,reserved,01a2
 idea,open-telemetry/opentelemetry-go,release-sdk-meter,reserved,01a2bf4a-6f08-7aa2-b70d-44aa8cd84ef5,2026-12-29T05:22:16Z,2026-12-30T05:22:16Z,Assigned repository.,https://github.com/open-telemetry/opentelemetry-go/issues/9864
 repo,microsoft/playwright,,reserved,01a2bf4b-7197-7bf3-ac8e-598fa9e56f32,2026-12-29T05:27:36Z,2026-12-30T05:27:36Z,Olympus task.,https://github.com/microsoft/playwright
 idea,weftcut/weftcut,slide-clip-between-neighbours,reserved,01a2bf4a-a619-71e2-83db-0a02fe0e0374,2026-12-29T05:47:41+00:00,2026-12-30T05:47:41+00:00,,
+idea,ffroliva/gflow-cli,stacked-branch-cleanup-preview-safety,used,01a2ba59-9d07-71b0-8bf9-f5a356056189,2026-12-29T06:16:17Z,,Verified Olympus scope.,https://github.com/ffroliva/gflow-cli
