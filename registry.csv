@@ -2451,7 +2451,6 @@ idea,akii09/pdfx,offline-theme-share-import,note,01a2adb8-50fc-7020-ba7f-6e4a300
 idea,madappgang/dingo,lsp-document-outline,reserved,01a2adb8-4efa-7e23-a96c-d7e0d23cd9c4,2026-12-25T15:04:11Z,2026-12-26T15:04:11Z,Assigned distinct scope.,https://github.com/MadAppGang/dingo
 idea,kengz/slm-lab,experiment-ranking,reserved,01a2adb8-5283-7b51-98f6-62654f7a0cdd,2026-12-25T15:04:21Z,2026-12-26T15:04:21Z,Active distinct-scope reservation.,https://github.com/kengz/SLM-Lab
 idea,microsoft/verona,floating-point-literal-separators,reserved,01a2adb8-514b-76c1-91b8-130a92793585,2026-12-25T15:04:33Z,2026-12-26T15:04:33Z,Assigned scope reserved.,https://github.com/microsoft/verona
-idea,openenv/openenv,opt-in-nested-rubric-score-breakdown,reserved,01a2adb8-4f3c-7fe0-a780-49c4de475b02,2026-12-25T15:03:46Z,2026-12-26T15:03:46Z,Assigned OpenEnv idea reserved.,https://github.com/openenv/OpenEnv
 idea,prefecthq/fastmcp,opt-in-nested-parameter-search,reserved,01a2adbf-feec-7af1-a934-bcb59905b215,2026-12-25T15:11:25Z,2026-12-26T15:11:25Z,Assigned distinct scope.,https://github.com/PrefectHQ/fastmcp
 idea,bruin-data/bruin,bounded-shortest-lineage-path,note,01a2adbf-fa5d-71d3-b752-6c089ec1ad46,2026-12-25T15:11:33Z,,Creation dropped after a legitimate 181099-token Orion solve below the 256000-token minimum. Native bundle and checks retained locally.,https://github.com/bruin-data/bruin
 idea,the-vibe-company/companion,quoted-agent-memory-search,note,,2026-12-25T17:13:49Z,,Assigned scope closed before submission.,https://github.com/The-Vibe-Company/companion
