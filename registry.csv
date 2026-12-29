@@ -2752,7 +2752,6 @@ idea,gridaco/grida,svg-inline-textpath-editing,reserved,01a2bf4a-ff48-7471-8ef9-
 idea,keploy/keploy,normalize-stale-recording-guard,reserved,01a2bf4a-cc64-7243-98c7-b06bd50f03e2,2026-12-29T05:14:38Z,2026-12-30T05:14:38Z,Check edited recordings before normalizing a test set.,https://github.com/keploy/keploy
 idea,openai/openai-agents-js,pause-streamed-run-after-current-turn,reserved,01a2bf4a-e527-7fb3-bbcd-aaae7def2f5f,2026-12-29T05:14:51Z,2026-12-30T05:14:51Z,Pause a live run at the end of the current turn.,https://github.com/openai/openai-agents-js
 idea,open-telemetry/opentelemetry-go,release-sdk-meter,reserved,01a2bf4a-6f08-7aa2-b70d-44aa8cd84ef5,2026-12-29T05:22:16Z,2026-12-30T05:22:16Z,Assigned repository.,https://github.com/open-telemetry/opentelemetry-go/issues/9864
-repo,microsoft/playwright,,reserved,01a2bf4b-7197-7bf3-ac8e-598fa9e56f32,2026-12-29T05:27:36Z,2026-12-30T05:27:36Z,Olympus task.,https://github.com/microsoft/playwright
 idea,weftcut/weftcut,slide-clip-between-neighbours,reserved,01a2bf4a-a619-71e2-83db-0a02fe0e0374,2026-12-29T05:47:41+00:00,2026-12-30T05:47:41+00:00,,
 idea,ffroliva/gflow-cli,stacked-branch-cleanup-preview-safety,used,01a2ba59-9d07-71b0-8bf9-f5a356056189,2026-12-29T06:16:17Z,,Verified Olympus scope.,https://github.com/ffroliva/gflow-cli
 idea,shcherbak-ai/contextgem,overlapping-concept-chunks-preserve-occurrences,reserved,01a2ba59-e8c9-7553-8536-76ec45224781,2026-12-29T06:32:57Z,2026-12-30T06:32:57Z,Document concept extraction with overlapping paragraph windows.,https://github.com/shcherbak-ai/contextgem
