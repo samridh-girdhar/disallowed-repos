@@ -2742,3 +2742,4 @@ repo,memexgarden/memex,,reserved,01a2bf43-15ee-7991-a8e7-abdf9f876c26,2026-12-29
 idea,microsoft/waza,pool-repeated-trials-across-native-results,reserved,01a2bf43-0d84-7c22-870d-7c31e83b8808,2026-12-29T00:57:09Z,2026-12-30T00:57:09Z,Pool trials from separate saved runs with overlap detection.,https://github.com/microsoft/waza
 idea,emanuele-web04/synara,keep-startup-events-during-provider-handoffs,reserved,01a2bf4a-98df-7121-a255-62ca9a104881,2026-12-29T00:57:13Z,2026-12-30T00:57:13Z,Keep startup events during provider handoffs.,https://github.com/Emanuele-web04/synara/issues/2834
 repo,sympy/sympy,,reserved,01a2bf4b-6584-73c2-9128-6d0f28d144b7,2026-12-29T00:58:01Z,2026-12-30T00:58:01Z,,https://github.com/sympy/sympy
+idea,vexa-ai/vexa,concurrent browser join handler and admission timeout isolation,reserved,01a2ae84-db5c-76b3-8547-51dc5653cf5b,2026-12-29T00:58:28Z,2026-12-30T00:58:28Z,Active assigned Olympus creation.,https://github.com/Vexa-ai/vexa
