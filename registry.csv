@@ -2783,3 +2783,4 @@ idea,growilabs/growi,keep-pending-links-out-of-preceding-editor-content,reserved
 repo,taskforcesh/bullmq,,used,01a2c091-97f3-7a53-bcaf-f057da651ba0,2026-12-29T22:13:01Z,,Verified Olympus delivery.,https://github.com/taskforcesh/bullmq
 idea,tsedio/tsed,stream-fetch-responses-on-node-adapters,reserved,01a2c3bb-79d4-7023-8422-d8423a5e60c6,2026-12-29T22:14:58Z,2026-12-30T22:14:58Z,,https://github.com/tsedio/tsed/issues/3439
 idea,xerrors/yuxi,reject-truncated-graph-extraction-responses,reserved,user_2vgb8KQTJFbYJFjFU6b8XUkq6lf,2026-12-29T23:01:18Z,2026-12-30T23:01:18Z,Reject model-output truncation before JSON repair in graph extraction.,https://github.com/xerrors/yuxi/issues/1277
+idea,growilabs/growi,restart-running-page-bulk-export,reserved,01a2c407-52e2-7313-9fb2-7848ee49c413,2026-12-29T23:02:45Z,2026-12-30T23:02:45Z,Restart running page bulk exports.,https://github.com/growilabs/growi
