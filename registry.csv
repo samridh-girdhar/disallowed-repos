@@ -2747,3 +2747,4 @@ idea,weftcut/weftcut,roll-edit-timeline-cut,reserved,01a2bf4a-a619-71e2-83db-0a0
 repo,django/django,,reserved,01a2bf4b-40e5-77d1-9fff-2087aefde59d,2026-12-29T05:11:26Z,2026-12-30T05:11:26Z,Olympus task.,https://github.com/django/django
 idea,vercel-labs/vgpu,managed-runtime-storage-arrays,reserved,01a2bf4a-8c3a-78e2-b8fa-c106900ab58c,2026-12-29T05:11:39Z,2026-12-30T05:11:39Z,,https://github.com/vercel-labs/vgpu
 idea,django/django,genericprefetch-nested-related-model-querysets,reserved,01a2bf4b-596e-74c0-9678-c7f6adc1eb62,2026-12-29T05:12:15Z,2026-12-30T05:12:15Z,Select querysets by related model on nested GenericPrefetch paths.,https://github.com/django/django
+repo,prefecthq/prefect,,reserved,01a2bf4b-4d0d-7610-aa66-c273d12b400f,2026-12-29T05:12:20Z,2026-12-30T05:12:20Z,Active Olympus task.,https://github.com/PrefectHQ/prefect
