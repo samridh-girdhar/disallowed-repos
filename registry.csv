@@ -2744,3 +2744,4 @@ idea,haris-musa/excel-mcp-server,copy-range-conditional-formatting-and-data-vali
 idea,janosmiko/lfk,log-top-row-live-lines,reserved,01a2bf49-f91b-7981-81ca-3be2dbb69bbe,2026-12-29T05:04:02+00:00,2026-12-30T05:04:02+00:00,Inspect the live lines contributing to a Log Top row.,https://github.com/janosmiko/lfk
 idea,werf/werf,update-include-pins-by-destination,reserved,01a2bf4a-b23c-7341-bb01-e13295c17a7c,2026-12-29T05:04:24Z,2026-12-30T05:04:24Z,Update include pins by destination.,https://github.com/werf/werf
 idea,weftcut/weftcut,roll-edit-timeline-cut,reserved,01a2bf4a-a619-71e2-83db-0a02fe0e0374,2026-12-29T05:04:29+00:00,2026-12-30T05:04:29+00:00,,
+repo,django/django,,reserved,01a2bf4b-40e5-77d1-9fff-2087aefde59d,2026-12-29T05:11:26Z,2026-12-30T05:11:26Z,Olympus task.,https://github.com/django/django
