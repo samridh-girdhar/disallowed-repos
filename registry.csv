@@ -1630,7 +1630,7 @@ repo,open-telemetry/opentelemetry-collector,,note,,2026-11-21T20:51:57Z,,Release
 repo,apache/beam,,note,01a200a1-d000-7900-92ac-17116afb5520,2026-11-22T03:12:37Z,,Released after local source comparison of candidate scope and public precedent. Current owner released the reservation after a native reuse screen found the examined scope compact. No task-length measurement.,https://github.com/apache/beam
 repo,delta-io/delta,,note,,2026-11-21T23:05:35Z,,Released after an unfinished local screen.,https://github.com/delta-io/delta
 repo,python-attrs/attrs,,note,,2026-11-21T23:23:11Z,,Released after local comparison established a compact implementation route.,https://github.com/python-attrs/attrs
-repo,sqlalchemy/sqlalchemy,,note,,2026-11-22T00:28:25Z,,Exploratory task paused. Under evaluation for a possible new task.,https://github.com/sqlalchemy/sqlalchemy
+repo,sqlalchemy/sqlalchemy,,reserved,01a2bf4b-0cbb-7c82-add7-91f6ff8724a5,2026-12-29T05:14:31Z,2026-12-30T05:14:31Z,Olympus task.,https://github.com/sqlalchemy/sqlalchemy
 repo,napari/napari,,note,codex-01a1-orion-wave-repo-153,2026-11-22T00:32:58Z,,Passed repository admission; reservation released with work unfinished,https://github.com/napari/napari
 repo,bokeh/bokeh,,note,codex-01a1-orion-wave-repo-153,2026-11-22T00:53:26Z,,Passed repository admission; reservation released with work unfinished,https://github.com/bokeh/bokeh
 repo,dagster-io/dagster,,used,codex-01a1-orion-wave-repo-153,2026-11-22T02:51:47Z,,Passed repository admission. Locally verified delivery,https://github.com/dagster-io/dagster
