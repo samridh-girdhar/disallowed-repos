@@ -2756,3 +2756,4 @@ repo,microsoft/playwright,,reserved,01a2bf4b-7197-7bf3-ac8e-598fa9e56f32,2026-12
 idea,weftcut/weftcut,slide-clip-between-neighbours,reserved,01a2bf4a-a619-71e2-83db-0a02fe0e0374,2026-12-29T05:47:41+00:00,2026-12-30T05:47:41+00:00,,
 idea,ffroliva/gflow-cli,stacked-branch-cleanup-preview-safety,used,01a2ba59-9d07-71b0-8bf9-f5a356056189,2026-12-29T06:16:17Z,,Verified Olympus scope.,https://github.com/ffroliva/gflow-cli
 idea,shcherbak-ai/contextgem,overlapping-concept-chunks-preserve-occurrences,reserved,01a2ba59-e8c9-7553-8536-76ec45224781,2026-12-29T06:32:57Z,2026-12-30T06:32:57Z,Document concept extraction with overlapping paragraph windows.,https://github.com/shcherbak-ai/contextgem
+idea,phuryn/claude-usage,resumed-message-usage-across-midnight,reserved,01a2a3a8-3a20-7050-a44f-185c6d8381ff,2026-12-29T07:24:19Z,2026-12-30T07:24:19Z,Reconcile daily and session counts for repeated message snapshots.,https://github.com/phuryn/claude-usage
