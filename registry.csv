@@ -2736,3 +2736,4 @@ idea,keploy/keploy,replay-failures-from-saved-run,used,01a2bce6-1f46-7553-9d1e-d
 idea,foundationdb/fdb-record-layer,single-type-aggregate-index-ordering,reserved,01a2ba42-3a8c-7050-a42f-55c5301ba549,2026-12-29T00:50:56Z,2026-12-30T00:50:56Z,Preserve grouping order when an aggregate index covers one record type.,https://github.com/FoundationDB/fdb-record-layer/issues/4046
 repo,microsoft/waza,,reserved,01a2bf43-1d00-7b21-a18c-dfcd75c9253e,2026-12-29T00:54:14Z,2026-12-30T00:54:14Z,,https://github.com/microsoft/waza
 repo,cloudflare/workers-sdk,,reserved,01a2bf43-201e-7af0-9c64-9848227f19a9,2026-12-29T00:55:25Z,2026-12-30T00:55:25Z,Active Olympus task.,https://github.com/cloudflare/workers-sdk
+repo,dlt-hub/dlt,,reserved,01a2bf43-19a5-7f50-8f4d-03befc768ed7,2026-12-29T00:55:33Z,2026-12-30T00:55:33Z,Active Olympus task.,https://github.com/dlt-hub/dlt
