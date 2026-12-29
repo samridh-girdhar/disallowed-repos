@@ -2734,3 +2734,4 @@ idea,openchamber/openchamber,open-conversation-search-message-in-owning-project,
 repo,kriswuli006/k-graph-saas,,used,01a2bce6-23bb-77c0-9d8b-f6e030319d0e,2026-12-28T20:56:00Z,,Repository verified.,https://github.com/KrisWuli006/k-graph-saas
 idea,keploy/keploy,replay-failures-from-saved-run,used,01a2bce6-1f46-7553-9d1e-dd9e34faa687,2026-12-28T21:00:01Z,,Replay just the failed cases of a saved test run.,https://github.com/keploy/keploy
 idea,foundationdb/fdb-record-layer,single-type-aggregate-index-ordering,reserved,01a2ba42-3a8c-7050-a42f-55c5301ba549,2026-12-29T00:50:56Z,2026-12-30T00:50:56Z,Preserve grouping order when an aggregate index covers one record type.,https://github.com/FoundationDB/fdb-record-layer/issues/4046
+repo,microsoft/waza,,reserved,01a2bf43-1d00-7b21-a18c-dfcd75c9253e,2026-12-29T00:54:14Z,2026-12-30T00:54:14Z,,https://github.com/microsoft/waza
