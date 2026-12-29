@@ -2744,7 +2744,6 @@ idea,haris-musa/excel-mcp-server,copy-range-conditional-formatting-and-data-vali
 idea,janosmiko/lfk,log-top-row-live-lines,reserved,01a2bf49-f91b-7981-81ca-3be2dbb69bbe,2026-12-29T05:04:02+00:00,2026-12-30T05:04:02+00:00,Inspect the live lines contributing to a Log Top row.,https://github.com/janosmiko/lfk
 idea,werf/werf,update-include-pins-by-destination,reserved,01a2bf4a-b23c-7341-bb01-e13295c17a7c,2026-12-29T05:04:24Z,2026-12-30T05:04:24Z,Update include pins by destination.,https://github.com/werf/werf
 idea,vercel-labs/vgpu,managed-runtime-storage-arrays,reserved,01a2bf4a-8c3a-78e2-b8fa-c106900ab58c,2026-12-29T05:11:39Z,2026-12-30T05:11:39Z,,https://github.com/vercel-labs/vgpu
-idea,django/django,genericprefetch-nested-related-model-querysets,reserved,01a2bf4b-596e-74c0-9678-c7f6adc1eb62,2026-12-29T05:12:15Z,2026-12-30T05:12:15Z,Select querysets by related model on nested GenericPrefetch paths.,https://github.com/django/django
 repo,prefecthq/prefect,,reserved,01a2bf4b-4d0d-7610-aa66-c273d12b400f,2026-12-29T05:12:20Z,2026-12-30T05:12:20Z,Active Olympus task.,https://github.com/PrefectHQ/prefect
 repo,romeerez/orchid-orm,,reserved,01a2bf4b-34de-75e1-958b-30bc87beb415,2026-12-29T05:12:46Z,2026-12-30T05:12:46Z,Active Olympus task.,https://github.com/romeerez/orchid-orm
 idea,pymc-labs/causalpy,save-and-reopen-fitted-experiments,reserved,01a2bf4a-d8b0-7ca2-86b9-16cffab66d43,2026-12-29T05:13:00Z,2026-12-30T05:13:00Z,,https://github.com/pymc-labs/CausalPy
