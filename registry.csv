@@ -2743,7 +2743,7 @@ repo,prefecthq/prefect,,reserved,01a2bf4b-4d0d-7610-aa66-c273d12b400f,2026-12-29
 repo,romeerez/orchid-orm,,reserved,01a2bf4b-34de-75e1-958b-30bc87beb415,2026-12-29T05:12:46Z,2026-12-30T05:12:46Z,Active Olympus task.,https://github.com/romeerez/orchid-orm
 idea,pymc-labs/causalpy,save-and-reopen-fitted-experiments,reserved,01a2bf4a-d8b0-7ca2-86b9-16cffab66d43,2026-12-29T05:13:00Z,2026-12-30T05:13:00Z,,https://github.com/pymc-labs/CausalPy
 idea,modelscope/ms-swift,resume-stateful-callbacks-in-v5-supervised-training,reserved,01a2bf4a-f2ad-7e30-bade-525146674855,2026-12-29T05:13:07Z,2026-12-30T05:13:07Z,Distinct v5 callback checkpoint and restore scope.,https://github.com/modelscope/ms-swift/tree/cf97376c0f7b5f110d81e77797574000d97017ea
-idea,keploy/keploy,normalize-stale-recording-guard,reserved,01a2bf4a-cc64-7243-98c7-b06bd50f03e2,2026-12-29T05:14:38Z,2026-12-30T05:14:38Z,Check edited recordings before normalizing a test set.,https://github.com/keploy/keploy
+idea,keploy/keploy,normalize-stale-recording-guard,used,01a2bf4a-cc64-7243-98c7-b06bd50f03e2,2026-12-29T18:14:56Z,,Check edited recordings before normalizing a test set.,https://github.com/keploy/keploy
 idea,openai/openai-agents-js,pause-streamed-run-after-current-turn,used,01a2bf4a-e527-7fb3-bbcd-aaae7def2f5f,2026-12-29T16:33:27Z,,Pause a live run at the end of the current turn.,https://github.com/openai/openai-agents-js
 idea,weftcut/weftcut,slide-clip-between-neighbours,reserved,01a2bf4a-a619-71e2-83db-0a02fe0e0374,2026-12-29T05:47:41+00:00,2026-12-30T05:47:41+00:00,,
 idea,ffroliva/gflow-cli,stacked-branch-cleanup-preview-safety,used,01a2ba59-9d07-71b0-8bf9-f5a356056189,2026-12-29T06:16:17Z,,Verified Olympus scope.,https://github.com/ffroliva/gflow-cli
