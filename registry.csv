@@ -2750,3 +2750,4 @@ idea,django/django,genericprefetch-nested-related-model-querysets,reserved,01a2b
 repo,prefecthq/prefect,,reserved,01a2bf4b-4d0d-7610-aa66-c273d12b400f,2026-12-29T05:12:20Z,2026-12-30T05:12:20Z,Active Olympus task.,https://github.com/PrefectHQ/prefect
 repo,romeerez/orchid-orm,,reserved,01a2bf4b-34de-75e1-958b-30bc87beb415,2026-12-29T05:12:46Z,2026-12-30T05:12:46Z,Active Olympus task.,https://github.com/romeerez/orchid-orm
 idea,pymc-labs/causalpy,save-and-reopen-fitted-experiments,reserved,01a2bf4a-d8b0-7ca2-86b9-16cffab66d43,2026-12-29T05:13:00Z,2026-12-30T05:13:00Z,,https://github.com/pymc-labs/CausalPy
+idea,modelscope/ms-swift,resume-stateful-callbacks-in-v5-supervised-training,reserved,01a2bf4a-f2ad-7e30-bade-525146674855,2026-12-29T05:13:07Z,2026-12-30T05:13:07Z,Distinct v5 callback checkpoint and restore scope.,https://github.com/modelscope/ms-swift/tree/cf97376c0f7b5f110d81e77797574000d97017ea
