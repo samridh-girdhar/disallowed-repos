@@ -2740,3 +2740,4 @@ repo,dlt-hub/dlt,,reserved,01a2bf43-19a5-7f50-8f4d-03befc768ed7,2026-12-29T00:55
 repo,kubernetes/kubernetes,,reserved,01a2bf43-114a-7fc1-a70b-e5091c0d4ea6,2026-12-29T00:55:56Z,2026-12-30T00:55:56Z,Active Olympus task.,https://github.com/kubernetes/kubernetes
 repo,memexgarden/memex,,reserved,01a2bf43-15ee-7991-a8e7-abdf9f876c26,2026-12-29T00:56:20Z,2026-12-30T00:56:20Z,Active Olympus task.,https://github.com/memexgarden/memex
 idea,microsoft/waza,pool-repeated-trials-across-native-results,reserved,01a2bf43-0d84-7c22-870d-7c31e83b8808,2026-12-29T00:57:09Z,2026-12-30T00:57:09Z,Pool trials from separate saved runs with overlap detection.,https://github.com/microsoft/waza
+idea,emanuele-web04/synara,keep-startup-events-during-provider-handoffs,reserved,01a2bf4a-98df-7121-a255-62ca9a104881,2026-12-29T00:57:13Z,2026-12-30T00:57:13Z,Keep startup events during provider handoffs.,https://github.com/Emanuele-web04/synara/issues/2834
