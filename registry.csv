@@ -2754,3 +2754,4 @@ idea,ffroliva/gflow-cli,stacked-branch-cleanup-preview-safety,used,01a2ba59-9d07
 idea,shcherbak-ai/contextgem,overlapping-concept-chunks-preserve-occurrences,reserved,01a2ba59-e8c9-7553-8536-76ec45224781,2026-12-29T06:32:57Z,2026-12-30T06:32:57Z,Document concept extraction with overlapping paragraph windows.,https://github.com/shcherbak-ai/contextgem
 idea,phuryn/claude-usage,resumed-message-usage-across-midnight,reserved,01a2a3a8-3a20-7050-a44f-185c6d8381ff,2026-12-29T07:24:19Z,2026-12-30T07:24:19Z,Reconcile daily and session counts for repeated message snapshots.,https://github.com/phuryn/claude-usage
 idea,vercel-labs/vgpu,managed-runtime-storage-arrays,used,01a2bf4a-8c3a-78e2-b8fa-c106900ab58c,2026-12-29T11:54:06Z,,,https://github.com/vercel-labs/vgpu
+idea,expensify/app,offline-split-search-currency-conversion,used,01a2a3a8-3a20-7050-a44f-185c6d8381ff,2026-12-29T13:32:37Z,,Offline split expense Search currency and rounding.,https://github.com/Expensify/App
