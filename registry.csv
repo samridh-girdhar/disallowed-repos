@@ -2755,3 +2755,4 @@ idea,shcherbak-ai/contextgem,overlapping-concept-chunks-preserve-occurrences,res
 idea,phuryn/claude-usage,resumed-message-usage-across-midnight,reserved,01a2a3a8-3a20-7050-a44f-185c6d8381ff,2026-12-29T07:24:19Z,2026-12-30T07:24:19Z,Reconcile daily and session counts for repeated message snapshots.,https://github.com/phuryn/claude-usage
 idea,vercel-labs/vgpu,managed-runtime-storage-arrays,used,01a2bf4a-8c3a-78e2-b8fa-c106900ab58c,2026-12-29T11:54:06Z,,,https://github.com/vercel-labs/vgpu
 idea,expensify/app,offline-split-search-currency-conversion,used,01a2a3a8-3a20-7050-a44f-185c6d8381ff,2026-12-29T13:32:37Z,,Offline split expense Search currency and rounding.,https://github.com/Expensify/App
+idea,getkimchi/kimchi,ACP same-ID close and reopen,reserved,01a2ba2c-4ae7-7c32-8901-55ac0adba3f3,2026-12-29T13:47:41Z,2026-12-30T13:47:41Z,Distinct ACP session reopen scope.,https://github.com/getkimchi/kimchi
