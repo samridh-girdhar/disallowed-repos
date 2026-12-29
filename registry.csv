@@ -2745,3 +2745,4 @@ idea,janosmiko/lfk,log-top-row-live-lines,reserved,01a2bf49-f91b-7981-81ca-3be2d
 idea,werf/werf,update-include-pins-by-destination,reserved,01a2bf4a-b23c-7341-bb01-e13295c17a7c,2026-12-29T05:04:24Z,2026-12-30T05:04:24Z,Update include pins by destination.,https://github.com/werf/werf
 idea,weftcut/weftcut,roll-edit-timeline-cut,reserved,01a2bf4a-a619-71e2-83db-0a02fe0e0374,2026-12-29T05:04:29+00:00,2026-12-30T05:04:29+00:00,,
 repo,django/django,,reserved,01a2bf4b-40e5-77d1-9fff-2087aefde59d,2026-12-29T05:11:26Z,2026-12-30T05:11:26Z,Olympus task.,https://github.com/django/django
+idea,vercel-labs/vgpu,managed-runtime-storage-arrays,reserved,01a2bf4a-8c3a-78e2-b8fa-c106900ab58c,2026-12-29T05:11:39Z,2026-12-30T05:11:39Z,,https://github.com/vercel-labs/vgpu
