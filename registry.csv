@@ -2787,3 +2787,4 @@ idea,keploy/keploy,postman-path-variable-import,dropped,user_2vgb8KQTJFbYJFjFU6b
 idea,keploy/keploy,postman-formdata-export,reserved,user_2vgb8KQTJFbYJFjFU6b8XUkq6lf,2026-12-30T00:35:00Z,2026-12-31T00:35:00Z,Export text and file form-data parts in Postman-compatible shape.,https://github.com/keploy/keploy/issues/5818
 idea,keploy/keploy,postman-formdata-export,dropped,user_2vgb8KQTJFbYJFjFU6b8XUkq6lf,2026-12-30T00:35:00Z,,Scope Gate rejected because an open upstream PR publicly implements the same behavior.
 idea,keploy/keploy,report-diff-missing-header-names,reserved,user_2vgb8KQTJFbYJFjFU6b8XUkq6lf,2026-12-30T00:50:00Z,2026-12-31T00:50:00Z,Preserve expected names when report diffs lack actual header or trailer keys.,https://github.com/keploy/keploy/issues/5838
+idea,keploy/keploy,report-diff-missing-header-names,dropped,user_2vgb8KQTJFbYJFjFU6b8XUkq6lf,2026-12-30T00:50:00Z,,Scope Gate rejected because an open upstream PR publicly implements the same behavior.
