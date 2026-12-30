@@ -2824,3 +2824,4 @@ idea,conduitio/conduit,fatal-destination-acks,used,01a2c449-ad73-7e51-ba66-08d70
 idea,fastled/fastled,continuous-dashed-stroke-paths,used,01a2c3bb-0c99-72f0-83c2-1afc365ecf1d,2026-12-30T07:01:39Z,,Verified readiness.,https://github.com/FastLED/FastLED
 idea,ng-select/ng-select,reversible-multiselect-ranges,used,01a2c3bb-84cf-7d71-8d2c-5ca9c85d47ab,2026-12-30T07:21:00Z,,Reversible mouse and keyboard ranges in multiselect.,https://github.com/ng-select/ng-select/issues/1944
 idea,tsedio/tsed,stream-fetch-responses-on-node-adapters,used,01a2c3bb-79d4-7023-8422-d8423a5e60c6,2026-12-30T07:34:05Z,,,https://github.com/tsedio/tsed/issues/3439
+idea,mrlesk/groma.md,rails-job-enqueue-relationships,reserved,01a2c474-dfa1-73b1-a334-1967bd6b89cc,2026-12-30T08:44:08Z,2026-12-31T08:44:08Z,Trace Active Job and Sidekiq enqueues to local handlers.,https://github.com/MrLesk/groma.md/issues/315
