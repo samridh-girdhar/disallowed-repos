@@ -2942,3 +2942,4 @@ idea,e2e-inc/e2e,selection-exact-test-pairs,reserved,01a2ccfe-ac14-77e0-a149-fc2
 idea,marcus/sidecar,browse-local-and-remote-stash-patches,reserved,01a2ccfe-cb2b-7362-8324-89fd07e4a43f,2026-12-31T16:49:54Z,2027-01-01T16:49:54Z,Read-only stash previews in local and remote Git Status.,https://github.com/marcus/sidecar/tree/8d4a46453ee7643a6a598aab3e256b4157983a40
 idea,yazelix/nova,Report all root config errors in one Nova check,reserved,01a2ccfe-a943-78a3-9b6b-678c095f4852,2026-12-31T16:50:00+00:00,2027-01-01T16:50:00+00:00,Assigned repository. Read-only validation across root settings and custom popups.,https://github.com/yazelix/nova
 idea,weftcut/weftcut,duplicate-tracks,reserved,01a2ccff-3976-7fc2-bff3-a6b1639aa017,2026-12-31T16:49:28Z,2027-01-01T16:49:28Z,,
+idea,amd/gaia,native PDF mixed-width CMap decoding,reserved,01a2ccfe-d6d3-73a0-90ee-6a2ef1dbcbaa,2026-12-31T16:50:10Z,2027-01-01T16:50:10Z,,https://github.com/amd/gaia
