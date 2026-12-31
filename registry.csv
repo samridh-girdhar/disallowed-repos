@@ -2950,3 +2950,4 @@ idea,mattermost/mattermost-mobile,move-conversations-between-sidebar-categories,
 idea,mattermost/mattermost-mobile,recover-recently-deleted-local-drafts,reserved,01a2ccff-32d2-79f1-8e31-5f241613fc63,2026-12-31T17:27:31Z,2027-01-01T17:27:31Z,Recover explicitly deleted drafts for one day on this device.,https://github.com/mattermost/mattermost-mobile
 idea,ThinkFlowLab/OpenDirector,export-saved-timeline-audio-stems,reserved,01a2ccfe-b2e0-7f20-a623-0486bbf8ccab,2026-12-31T18:26:59Z,2027-01-01T18:26:59Z,Export separate synchronized audio tracks for audio editing.,https://github.com/ThinkFlowLab/OpenDirector
 idea,weftcut/weftcut,join-through-edits,dropped,01a2cda4-dc0b-7490-b558-720240ea20e4,2026-12-31T20:16:34Z,,,
+idea,weftcut/weftcut,retime-speed-points,reserved,01a2cdc5-c021-7fc0-8365-5861b8858986,2026-12-31T20:34:07Z,2027-01-01T20:34:07Z,,https://github.com/weftcut/weftcut/issues/52
