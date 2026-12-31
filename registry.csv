@@ -2943,3 +2943,4 @@ idea,marcus/sidecar,browse-local-and-remote-stash-patches,reserved,01a2ccfe-cb2b
 idea,yazelix/nova,Report all root config errors in one Nova check,reserved,01a2ccfe-a943-78a3-9b6b-678c095f4852,2026-12-31T16:50:00+00:00,2027-01-01T16:50:00+00:00,Assigned repository. Read-only validation across root settings and custom popups.,https://github.com/yazelix/nova
 idea,weftcut/weftcut,duplicate-tracks,reserved,01a2ccff-3976-7fc2-bff3-a6b1639aa017,2026-12-31T16:49:28Z,2027-01-01T16:49:28Z,,
 idea,amd/gaia,native PDF mixed-width CMap decoding,reserved,01a2ccfe-d6d3-73a0-90ee-6a2ef1dbcbaa,2026-12-31T16:50:10Z,2027-01-01T16:50:10Z,,https://github.com/amd/gaia
+idea,xerrors/yuxi,revocable-text-transcript-shares,reserved,01a2ccfe-7bb2-7fe1-a297-130f4a3a5b3b,2026-12-31T16:49:05Z,2027-01-01T16:49:05Z,Share a frozen chat transcript up to a final answer with another Yuxi account and revoke access.,https://github.com/xerrors/Yuxi/tree/40615b5c2fe5df2daed467cb6dd90e170d2c0385
