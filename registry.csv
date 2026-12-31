@@ -2951,3 +2951,4 @@ idea,argoproj/argo-cd,resource-field-owners-comparison,reserved,01a2ccfe-a263-78
 idea,aws-amplify/amplify-cli,gen2-lambda-geo-resource-access,reserved,01a2ccfe-b0b0-7122-9fed-89fc86e9022f,2026-12-31T16:50:32Z,2027-01-01T16:50:32Z,Gen 2 migration of Gen 1 Lambda access to geo resources.,https://github.com/aws-amplify/amplify-cli/issues/14806
 idea,ng-select/ng-select,review-selected-chips,reserved,01a2ccfe-efff-7e40-b155-353455c7e1d6,2026-12-31T16:50:39Z,2027-01-01T16:50:39Z,Review and filter selected chips in the dropdown.,https://github.com/ng-select/ng-select/issues/1009
 idea,tsedio/tsed,async-iterable-event-streams,reserved,01a2ccff-157e-7212-ad84-f891340e319e,2026-12-31T16:50:50Z,2027-01-01T16:50:50Z,,https://github.com/tsedio/tsed
+idea,fastled/fastled,constant-speed-svg-paths-for-xypath,reserved,01a2ccfe-8491-7620-9033-3be74bf59cd6,2026-12-31T16:49:05Z,2027-01-01T16:49:05Z,Assigned FastLED repository.,https://github.com/fastled/fastled
