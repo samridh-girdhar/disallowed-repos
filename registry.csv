@@ -2843,3 +2843,5 @@ idea,growilabs/growi,restart-running-page-bulk-export,reserved,01a2c407-52e2-731
 idea,mrlesk/groma.md,go-workspace-member-resolution,reserved,01a2c407-5dfb-7e71-8d75-83743e826905,2026-12-31T01:39:54Z,2027-01-01T01:39:54Z,Go workspace calls and HTTP handlers.,https://github.com/MrLesk/groma.md
 idea,yazelix/nova,Preserve hard-linked runtime notices,reserved,01a2c406-e799-7851-9e5c-6fb7a9591485,2026-12-31T01:39:51Z,2027-01-01T01:39:51Z,Keep license files available for release review.,https://github.com/yazelix/nova
 idea,crowi/crowi,restore-page-to-alternate-path,reserved,01a2c407-319d-7060-a04e-d7eadae8b2ce,2026-12-31T01:40:36Z,2027-01-01T01:40:36Z,Restore a trashed page to a different wiki path.,https://github.com/crowi/crowi
+idea,tsedio/tsed,exact-redis-index-lookups,dropped,01a2a3a8-3a20-7050-a44f-185c6d8381ff,2026-12-31T01:40:27Z,,Existing submissions already cover this lookup behavior.,https://github.com/tsedio/tsed
+idea,tsedio/tsed,platform-views-resolution,reserved,01a2c406-fc87-77f0-98c7-c054efbce613,2026-12-31T01:40:27Z,2027-01-01T01:40:27Z,Resolve template names within view locations and retry lookups after a miss.,https://github.com/tsedio/tsed
