@@ -2905,3 +2905,4 @@ idea,benzino77/tasmocompiler,interactive-fifo-compiler-reservations,reserved,01a
 idea,keploy/keploy,offline-har-import,reserved,01a2cbca-d010-7721-8b22-6ff2dc11be0d,2026-12-31T11:12:36Z,2027-01-01T11:12:36Z,Import local HTTP archives as recorded test sets.,https://github.com/keploy/keploy
 idea,domainaware/parsedmarc,sqlite-relational-report-output,reserved,01a2cbca-c4fb-7c70-b4a7-517342b40600,2026-12-31T11:12:02Z,2027-01-01T11:12:02Z,Assigned distinct Olympus scope reserved.,https://github.com/domainaware/parsedmarc
 idea,help-me-mom/ng-mocks,ngmocks-set-inputs-on-descendants,reserved,01a2cbca-8713-7791-afb6-d3e07b0d9b1a,2026-12-31T11:12:44Z,2027-01-01T11:12:44Z,Write public inputs on already rendered descendants via ngMocks.setInputs.,https://github.com/help-me-mom/ng-mocks
+idea,tsedio/tsed,unwrapped-model-properties,reserved,01a2cbca-e3da-7370-acb0-91ec9a15b8ee,2026-12-31T11:12:17Z,2027-01-01T11:12:17Z,,https://github.com/tsedio/tsed
