@@ -2868,3 +2868,4 @@ idea,mrlesk/groma.md,php-http-trait-adaptations,reserved,01a2cb78-2373-7020-bb90
 idea,weftcut/weftcut,cross-composition-copy,reserved,01a2cb78-3c32-7303-9ddb-7ff1efc5e892,2026-12-31T09:43:19Z,2027-01-01T09:43:19Z,,
 idea,growilabs/growi,browsable-offline-html-page-archive,reserved,01a2cb77-ce87-7832-950b-318729a5f2c3,2026-12-31T09:43:07Z,2027-01-01T09:43:07Z,Offer a browsable offline HTML page archive with index and local page links.,https://github.com/growilabs/growi
 idea,domainaware/parsedmarc,persist-mailbox-save-retries-across-restarts,reserved,01a2cb78-0bb0-76d1-ad62-50556ab3a746,2026-12-31T09:42:57Z,2027-01-01T09:42:57Z,Assigned distinct Olympus scope reserved.,https://github.com/domainaware/parsedmarc
+idea,help-me-mom/ng-mocks,mockrender-replace-live-params,reserved,01a2cb77-be63-7ca1-995a-f0a57a58f570,2026-12-31T09:43:28Z,2027-01-01T09:43:28Z,Replace the params object on an existing MockRender fixture.,https://github.com/help-me-mom/ng-mocks
