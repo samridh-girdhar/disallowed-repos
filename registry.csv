@@ -2842,3 +2842,4 @@ idea,apmantza/pi-lens,per-tool-situational-loading,reserved,01a2c407-68b9-7be1-b
 idea,growilabs/growi,restart-running-page-bulk-export,reserved,01a2c407-52e2-7313-9fb2-7848ee49c413,2026-12-31T01:39:49Z,2027-01-01T01:39:49Z,Restart running page bulk exports.,https://github.com/growilabs/growi
 idea,mrlesk/groma.md,go-workspace-member-resolution,reserved,01a2c407-5dfb-7e71-8d75-83743e826905,2026-12-31T01:39:54Z,2027-01-01T01:39:54Z,Go workspace calls and HTTP handlers.,https://github.com/MrLesk/groma.md
 idea,yazelix/nova,Preserve hard-linked runtime notices,reserved,01a2c406-e799-7851-9e5c-6fb7a9591485,2026-12-31T01:39:51Z,2027-01-01T01:39:51Z,Keep license files available for release review.,https://github.com/yazelix/nova
+idea,crowi/crowi,restore-page-to-alternate-path,reserved,01a2c407-319d-7060-a04e-d7eadae8b2ce,2026-12-31T01:40:36Z,2027-01-01T01:40:36Z,Restore a trashed page to a different wiki path.,https://github.com/crowi/crowi
