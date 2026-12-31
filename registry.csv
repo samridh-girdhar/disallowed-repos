@@ -2922,3 +2922,4 @@ idea,argoproj/argo-cd,appset-recursive-combinations,reserved,01a2cbca-b409-7e03-
 idea,ng-select/ng-select,shift-range-selection,reserved,01a2cbca-cbed-7731-91c9-8f5599357bf3,2026-12-31T11:13:54Z,2027-01-01T11:13:54Z,Reversible multiselect ranges with Shift and keyboard.,https://github.com/ng-select/ng-select/issues/1797
 idea,e2e-inc/e2e,seeded-test-order,reserved,01a2cbca-ba60-7620-9061-d4d89decf050,2026-12-31T11:13:44Z,2027-01-01T11:13:44Z,Reproduce order dependencies with a seeded shuffle in list and run.,https://github.com/e2e-inc/e2e
 idea,yazelix/nova,Preview changes to the generated Yazi configuration,reserved,01a2cbca-d41e-7043-99ce-fa99e55f7dd5,2026-12-31T11:14:22Z,2027-01-01T11:14:22Z,Assigned repository. Read-only Yazi materialization diff.,https://github.com/yazelix/nova
+idea,weftcut/weftcut,roll-cut-with-transitions,reserved,01a2cbca-c880-7123-83c6-00b39ac6738b,2026-12-31T11:13:12Z,2027-01-01T11:13:12Z,,
