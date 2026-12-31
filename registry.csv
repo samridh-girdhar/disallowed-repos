@@ -2854,3 +2854,4 @@ idea,ThinkFlowLab/OpenDirector,synchronize-workspace-project-catalog-across-wind
 idea,amd/gaia,chat model GPU load diagnostics,reserved,01a2c3d1-1bcd-7be2-9b1e-12d8d7a2dae6,2026-12-31T01:43:24Z,2027-01-01T01:43:24Z,,https://github.com/amd/gaia
 idea,werf/werf,inspect-published-values-during-render,reserved,01a2c406-f385-7c73-a779-9dde964a9bd4,2026-12-31T01:44:54Z,2027-01-01T01:44:54Z,Inspect merged publication values when rendering a bundle.,https://github.com/werf/werf
 idea,janosmiko/lfk,log-top-cri-envelopes,reserved,01a2c3d1-1994-74b1-843c-a5f68121a2da,2026-12-31T01:47:19Z,2027-01-01T01:47:19Z,Log Top support for container log envelopes.,https://github.com/janosmiko/lfk
+idea,aws-amplify/amplify-cli,gen2-refactor-source-reference-resolution,reserved,01a2c9de-d495-7390-88a7-99b19eef9181,2026-12-31T02:16:57Z,2027-01-01T02:16:57Z,Keep stack references valid when a migration preparation change set is empty.,https://github.com/aws-amplify/amplify-cli/issues/15021
