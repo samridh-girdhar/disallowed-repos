@@ -2888,3 +2888,4 @@ idea,crowi/crowi,page-comment-replies,reserved,01a2cb90-1c5a-7752-8730-44b50dda5
 idea,growilabs/growi,duplicate-page-with-attachments,reserved,01a2cb90-2ddb-7743-8d4e-fc09a047266e,2026-12-31T10:09:57Z,2027-01-01T10:09:57Z,Copy attachments when duplicating pages.,https://github.com/growilabs/growi
 idea,ffroliva/gflow-cli,relink-moved-catalog-downloads,reserved,01a2cb8f-bccc-7a51-aed8-990dfbbc10f4,2026-12-31T10:10:04Z,2027-01-01T10:10:04Z,,https://github.com/ffroliva/gflow-cli
 idea,e2e-inc/e2e,act-step-observations,reserved,01a2cb90-86a1-7581-8a55-cfb883b5ea3b,2026-12-31T10:10:20Z,2027-01-01T10:10:20Z,Show optional act observations on live and replayed steps.,https://github.com/e2e-inc/e2e/issues/2384
+idea,conduitio/conduit,durable-delete-hook-guard,reserved,01a2cb90-517f-7960-8199-eef522b3350b,2026-12-31T10:10:23Z,2027-01-01T10:10:23Z,Keep the delete hook safeguard after restart.,https://github.com/ConduitIO/conduit/pull/3367
