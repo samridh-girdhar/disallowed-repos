@@ -2953,3 +2953,4 @@ idea,ng-select/ng-select,review-selected-chips,reserved,01a2ccfe-efff-7e40-b155-
 idea,tsedio/tsed,async-iterable-event-streams,reserved,01a2ccff-157e-7212-ad84-f891340e319e,2026-12-31T16:50:50Z,2027-01-01T16:50:50Z,,https://github.com/tsedio/tsed
 idea,fastled/fastled,constant-speed-svg-paths-for-xypath,reserved,01a2ccfe-8491-7620-9033-3be74bf59cd6,2026-12-31T16:49:05Z,2027-01-01T16:49:05Z,Assigned FastLED repository.,https://github.com/fastled/fastled
 idea,help-me-mom/ng-mocks,mockrender-two-way-bindings,reserved,01a2ccfe-91ed-7e53-98dc-31dfe33be98a,2026-12-31T16:49:52Z,2027-01-01T16:49:52Z,Two-way params in generated MockRender templates.,https://github.com/help-me-mom/ng-mocks
+idea,tsedio/tsed,multipart-json-fields-and-blobs,reserved,01a2ccff-157e-7212-ad84-f891340e319e,2026-12-31T17:21:13Z,2027-01-01T17:21:13Z,,https://github.com/tsedio/tsed/issues/2745
