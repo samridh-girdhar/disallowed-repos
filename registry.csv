@@ -2939,7 +2939,6 @@ idea,keploy/keploy,export-selected-recordings-to-new-set,reserved,01a2ccff-09cb-
 idea,crowi/crowi,watched-and-muted-pages-settings,used,01a2ccfe-8be7-7a62-bce2-0f1f4e30b030,2026-12-31T18:00:06Z,,Manage watched and muted pages from Crowi account settings.,https://github.com/crowi/crowi/tree/1669d6f401c58029d7da5344c910365bfb166ef8
 idea,argoproj/argo-cd,resource-field-owners-comparison,note,01a2ccfe-a263-78f2-857c-35133b2ebb83,2026-12-31T18:22:14Z,,Released after task evaluation.,https://github.com/argoproj/argo-cd/issues/23927
 idea,aws-amplify/amplify-cli,gen2-lambda-geo-resource-access,reserved,01a2ccfe-b0b0-7122-9fed-89fc86e9022f,2026-12-31T16:50:32Z,2027-01-01T16:50:32Z,Gen 2 migration of Gen 1 Lambda access to geo resources.,https://github.com/aws-amplify/amplify-cli/issues/14806
-idea,ng-select/ng-select,review-selected-chips,reserved,01a2ccfe-efff-7e40-b155-353455c7e1d6,2026-12-31T16:50:39Z,2027-01-01T16:50:39Z,Review and filter selected chips in the dropdown.,https://github.com/ng-select/ng-select/issues/1009
 idea,fastled/fastled,constant-speed-svg-paths-for-xypath,used,01a2ccfe-8491-7620-9033-3be74bf59cd6,2026-12-31T21:18:37Z,,Verified FastLED bundle and launch of four current Orion runs.,https://github.com/fastled/fastled
 idea,help-me-mom/ng-mocks,mockrender-two-way-bindings,note,01a2ccfe-91ed-7e53-98dc-31dfe33be98a,2026-12-31T18:37:49Z,,Two-way params in generated MockRender templates. Released.,https://github.com/help-me-mom/ng-mocks
 idea,tsedio/tsed,multipart-json-fields-and-blobs,reserved,01a2ccff-157e-7212-ad84-f891340e319e,2026-12-31T17:21:13Z,2027-01-01T17:21:13Z,,https://github.com/tsedio/tsed/issues/2745
@@ -2948,3 +2947,4 @@ idea,mattermost/mattermost-mobile,recover-recently-deleted-local-drafts,reserved
 idea,ThinkFlowLab/OpenDirector,export-saved-timeline-audio-stems,reserved,01a2ccfe-b2e0-7f20-a623-0486bbf8ccab,2026-12-31T18:26:59Z,2027-01-01T18:26:59Z,Export separate synchronized audio tracks for audio editing.,https://github.com/ThinkFlowLab/OpenDirector
 idea,weftcut/weftcut,join-through-edits,dropped,01a2cda4-dc0b-7490-b558-720240ea20e4,2026-12-31T20:16:34Z,,,
 idea,weftcut/weftcut,retime-speed-points,reserved,01a2cdc5-c021-7fc0-8365-5861b8858986,2026-12-31T20:34:07Z,2027-01-01T20:34:07Z,,https://github.com/weftcut/weftcut/issues/52
+idea,ng-select/ng-select,review-selected-chips,used,01a2ccfe-efff-7e40-b155-353455c7e1d6,2026-12-31T22:11:17Z,,Review and filter selected chips in the dropdown.,https://github.com/ng-select/ng-select/issues/1009
