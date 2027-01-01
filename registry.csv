@@ -2985,3 +2985,4 @@ idea,crowi/crowi,revision-line-blame,reserved,01a2ceca-1367-7de0-b21e-26687f00bb
 idea,keploy/keploy,report-merge-partial-reruns,reserved,01a2ceca-631a-75f0-b2b6-66bd3d9126bd,2027-01-01T01:10:34Z,2027-01-02T01:10:34Z,Show partial reruns together in a combined report.,https://github.com/keploy/keploy
 idea,janosmiko/lfk,explorer-multi-column-sort,reserved,01a2ceca-18f4-7d92-b23e-12aaaac463a9,2027-01-01T01:10:47Z,2027-01-02T01:10:47Z,Sort resource lists by multiple columns in order of priority.,https://github.com/janosmiko/lfk
 idea,ffroliva/gflow-cli,offline-media-lineage,reserved,01a2ceca-2740-7110-a1f7-30b0e809ea3b,2027-01-01T01:10:53Z,2027-01-02T01:10:53Z,,https://github.com/ffroliva/gflow-cli
+idea,ng-select/ng-select,apply-multiselect-draft,reserved,01a2cecb-2a34-7963-a62d-9b5425b9b59c,2027-01-01T01:10:59Z,2027-01-02T01:10:59Z,Apply or discard pending multiselect edits from a footer.,https://github.com/ng-select/ng-select/issues/1838
