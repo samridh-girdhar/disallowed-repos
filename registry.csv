@@ -3022,7 +3022,7 @@ idea,aws-amplify/amplify-cli,gen2-appsync-model-table-bindings,used,01a2cefa-585
 idea,module-federation/core,metro-lazy-expose-imports,used,01a2ce96-fb22-7623-86b3-2a6941b36cfb,2027-01-01T06:46:11Z,,Keep dynamic imports lazy in production Metro remotes.,https://github.com/module-federation/core
 idea,domainaware/parsedmarc,ses-s3-mailbox,used,01a2ce97-26a7-7303-b6e1-e336536b4e2c,2027-01-01T07:54:33Z,,,https://github.com/domainaware/parsedmarc/discussions/901
 idea,weftcut/weftcut,clip-selection-clipboard,used,01a2c474-a773-7a61-b61f-8e4029b03905,2027-01-01T10:00:03Z,,,
-idea,crowi/crowi,page-notification-inbox,reserved,01a2d082-b97a-7563-9bf3-2d7ea60a86cc,2027-01-01T09:11:00Z,2027-01-02T09:11:00Z,Review grouped page notifications and mark just the unchanged ones read from the CLI.,https://github.com/crowi/crowi/tree/d5e3cf8969a6baec5112b67da2d3016c27e5bffa
+idea,crowi/crowi,page-notification-inbox,used,01a2d082-b97a-7563-9bf3-2d7ea60a86cc,2027-01-01T19:20:52Z,,Review grouped page notifications and mark just the unchanged ones read from the CLI.,https://github.com/crowi/crowi/tree/d5e3cf8969a6baec5112b67da2d3016c27e5bffa
 idea,ouonnki/ouonnkitv,synced-favorite-collections,used,01a2d082-5f71-74e2-aa9c-8a7d6a73676a,2027-01-01T14:51:00Z,,Organize favorites into synced collections.,https://github.com/Ouonnki/OuonnkiTV
 idea,help-me-mom/ng-mocks,ngmocks-by-role-selector,reserved,01a2d082-a462-70c1-9e0b-67ecc0a1269f,2027-01-01T09:11:40Z,2027-01-02T09:11:40Z,Select rendered elements by role and name.,https://github.com/help-me-mom/ng-mocks
 idea,fastled/fastled,streaming-jpeg-fragments,used,01a2d082-8437-7012-9bb1-039c10958276,2027-01-01T17:51:06Z,,Decode JPEGs from incoming fragments.,https://github.com/FastLED/FastLED
