@@ -3058,3 +3058,4 @@ idea,4gray/iptvnator,tv-repeat-scene-range,reserved,01a2d082-9971-7233-8074-0fd2
 idea,e2e-inc/e2e,cli-separate-project-root,used,01a2cef9-6cfb-72c1-9032-1ec978178193,2027-01-01T09:48:44Z,,Use an external config with a different project directory.,https://github.com/e2e-inc/e2e/issues/2904
 idea,ng-select/ng-select,pending-tag-request-order,rejected,01a2d0c5-20db-7201-bc5e-478b3d06a01c,2027-01-01T12:03:24Z,,Earlier task covers pending tag ordering.,https://github.com/ng-select/ng-select
 idea,ng-select/ng-select,sticky-group-headings,reserved,01a2d0c5-20db-7201-bc5e-478b3d06a01c,2027-01-01T12:03:24Z,2027-01-02T12:03:24Z,Keep the current group heading visible while scrolling.,https://github.com/ng-select/ng-select/issues/2260
+idea,janosmiko/lfk,log-filter-same-source-context,reserved,01a2d17d-ca02-7540-b183-aca61482921f,2027-01-01T13:46:00Z,2027-01-02T13:46:00Z,Show surrounding log lines from the same pod and container.,https://github.com/janosmiko/lfk
