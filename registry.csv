@@ -2948,3 +2948,4 @@ idea,ThinkFlowLab/OpenDirector,export-saved-timeline-audio-stems,reserved,01a2cc
 idea,weftcut/weftcut,join-through-edits,dropped,01a2cda4-dc0b-7490-b558-720240ea20e4,2026-12-31T20:16:34Z,,,
 idea,weftcut/weftcut,retime-speed-points,reserved,01a2cdc5-c021-7fc0-8365-5861b8858986,2026-12-31T20:34:07Z,2027-01-01T20:34:07Z,,https://github.com/weftcut/weftcut/issues/52
 idea,ng-select/ng-select,review-selected-chips,used,01a2ccfe-efff-7e40-b155-353455c7e1d6,2026-12-31T22:11:17Z,,Review and filter selected chips in the dropdown.,https://github.com/ng-select/ng-select/issues/1009
+idea,janosmiko/lfk,fullscreen-resource-map-browser,reserved,01a2ce96-f016-73f1-80f9-f088ed4c674f,2027-01-01T00:14:24Z,2027-01-02T00:14:24Z,Browse and filter the resource relationship tree fullscreen.,https://github.com/janosmiko/lfk
