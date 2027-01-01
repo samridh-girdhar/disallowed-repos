@@ -3080,3 +3080,4 @@ idea,yazelix/nova,Preserve TOML comments when saving or resetting settings,reser
 idea,yazelix/nova,Recover failed startup picker handoffs in Nova,reserved,01a2d1ae-4882-7b33-b5ec-58d1e072cd4d,2027-01-01T14:51:42+00:00,2027-01-02T14:51:42+00:00,Assigned repository. Restore picker and workspace after an unsuccessful editor handoff.,https://github.com/yazelix/nova
 idea,domainaware/parsedmarc,replay-saved-report-exports,used,01a2cef1-965c-7ec1-aaee-6670a039356f,2027-01-01T15:14:36Z,,,https://github.com/domainaware/parsedmarc
 idea,ffroliva/gflow-cli,offline-media-lineage,reserved,01a2ceca-2740-7110-a1f7-30b0e809ea3b,2027-01-01T15:31:01Z,2027-01-02T15:31:01Z,,https://github.com/ffroliva/gflow-cli
+idea,benzino77/tasmocompiler,local-tasmota-driver-packs,reserved,01a2d1fb-ebfa-7050-bd1c-724e4c423905,2027-01-01T16:04:20Z,2027-01-02T16:04:20Z,Select local driver packs for a firmware build.,https://github.com/benzino77/tasmocompiler
