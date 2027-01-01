@@ -2987,3 +2987,4 @@ idea,janosmiko/lfk,explorer-multi-column-sort,reserved,01a2ceca-18f4-7d92-b23e-1
 idea,ffroliva/gflow-cli,offline-media-lineage,reserved,01a2ceca-2740-7110-a1f7-30b0e809ea3b,2027-01-01T01:10:53Z,2027-01-02T01:10:53Z,,https://github.com/ffroliva/gflow-cli
 idea,ng-select/ng-select,apply-multiselect-draft,reserved,01a2cecb-2a34-7963-a62d-9b5425b9b59c,2027-01-01T01:10:59Z,2027-01-02T01:10:59Z,Apply or discard pending multiselect edits from a footer.,https://github.com/ng-select/ng-select/issues/1838
 idea,aws-amplify/amplify-cli,gen2-storage-overrides,reserved,01a2ceca-306b-7fd2-a72d-14dd1f522dc1,2027-01-01T01:11:02Z,2027-01-02T01:11:02Z,Carry bucket and table overrides into Gen 2 storage.,https://github.com/aws-amplify/amplify-cli/issues/14640
+idea,werf/werf,review-saved-meta-repo-migration-plans,reserved,01a2ceca-f4c1-7a63-80ea-2178865519ba,2027-01-01T01:11:05Z,2027-01-02T01:11:05Z,Review and apply metadata migration plans.,https://github.com/werf/werf
