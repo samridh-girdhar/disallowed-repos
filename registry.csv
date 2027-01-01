@@ -3042,3 +3042,4 @@ idea,domainaware/parsedmarc,ses-s3-mailbox,used,01a2ce97-26a7-7303-b6e1-e336536b
 idea,e2e-inc/e2e,since-last-run-declared-inputs,reserved,01a2ceca-2926-7eb1-9013-cb8bf01353b8,2027-01-01T08:21:12Z,2027-01-02T08:21:12Z,Limit incremental reruns to declared test and setup inputs.,https://github.com/e2e-inc/e2e
 idea,weftcut/weftcut,clip-selection-clipboard,reserved,01a2c474-a773-7a61-b61f-8e4029b03905,2027-01-01T09:06:08Z,2027-01-02T09:06:08Z,,
 idea,crowi/crowi,page-notification-inbox,reserved,01a2d082-b97a-7563-9bf3-2d7ea60a86cc,2027-01-01T09:11:00Z,2027-01-02T09:11:00Z,Review grouped page notifications and mark just the unchanged ones read from the CLI.,https://github.com/crowi/crowi/tree/d5e3cf8969a6baec5112b67da2d3016c27e5bffa
+idea,ouonnki/ouonnkitv,synced-favorite-collections,reserved,01a2d082-5f71-74e2-aa9c-8a7d6a73676a,2027-01-01T09:11:09Z,2027-01-02T09:11:09Z,Organize favorites into synced collections.,https://github.com/Ouonnki/OuonnkiTV
