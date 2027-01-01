@@ -2972,3 +2972,4 @@ idea,ng-select/ng-select,paste-options-and-tags,reserved,01a2ce97-5a41-75d3-95ce
 idea,fastled/fastled,named-screenmap-segment-playback-in-fled,reserved,01a2ce96-ed5a-7a50-99e2-5364346c5bc2,2027-01-01T00:16:05Z,2027-01-02T00:16:05Z,Play one named segment from a multistrip FLED video.,https://github.com/FastLED/FastLED
 idea,argoproj/argo-cd,namespace-scoped-label-selectors,reserved,01a2ce96-f014-7e32-b28f-58653a85a2d2,2027-01-01T00:16:11Z,2027-01-02T00:16:11Z,Scope resource label selectors by namespace.,https://github.com/argoproj/argo-cd
 idea,marcus/sidecar,equalize-pane-sizes-in-the-current-grid,reserved,01a2ce97-01a6-7b63-86bc-5d6edc6173e3,2027-01-01T00:15:21Z,2027-01-02T00:15:21Z,,https://github.com/marcus/sidecar/tree/8d4a46453ee7643a6a598aab3e256b4157983a40
+idea,werf/werf,config-render-input-provenance,reserved,01a2ce97-5a1e-7c40-8db8-7c927aad40ff,2027-01-01T00:16:18Z,2027-01-02T00:16:18Z,Report the inputs to config render.,https://github.com/werf/werf
