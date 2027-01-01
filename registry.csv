@@ -3003,3 +3003,4 @@ idea,4gray/iptvnator,desktop-m3u-guide-grid-tvg-shift,reserved,01a2ceca-21cb-76a
 idea,mattermost/mattermost-mobile,reorder-shared-channel-bookmarks,reserved,01a2ceca-c180-7761-9b50-21dddd5554d5,2027-01-01T01:11:58Z,2027-01-02T01:11:58Z,Rearrange shared channel bookmarks on mobile.,https://github.com/mattermost/mattermost-mobile
 idea,foundationdb/fdb-record-layer,sql-lag-lead,reserved,01a2ceca-8e81-7be1-aee8-f97d4d73ba06,2027-01-01T01:11:39Z,2027-01-02T01:11:39Z,Return neighboring values with SQL LAG and LEAD.,https://github.com/FoundationDB/fdb-record-layer/issues/3540
 idea,amd/gaia,cli schedule run history,reserved,01a2ceca-1c92-7761-98ea-926a7d2cb94f,2027-01-01T01:12:06Z,2027-01-02T01:12:06Z,,https://github.com/amd/gaia
+idea,argoproj/argo-cd,named-source-auto-sync,reserved,01a2ceca-2398-7b01-a4ed-f3e0dd8161a7,2027-01-01T01:12:10Z,2027-01-02T01:12:10Z,Select named sources as triggers for automated sync.,https://github.com/argoproj/argo-cd/issues/23710
