@@ -3041,3 +3041,4 @@ idea,foundationdb/fdb-record-layer,sql-insert-on-conflict,reserved,01a2cefa-b5e6
 idea,argoproj/argo-cd,rollingsync-health-duration,reserved,01a2cefa-e2cd-73a2-b9f1-db1d42cf0b47,2027-01-01T02:05:25Z,2027-01-02T02:05:25Z,Wait for sustained application health during RollingSync.,https://github.com/argoproj/argo-cd/issues/32094
 idea,weftcut/weftcut,overwrite-move,reserved,01a2cefb-721c-7f60-b1cb-535cc4d1e472,2027-01-01T02:05:28Z,2027-01-02T02:05:28Z,,
 idea,help-me-mom/ng-mocks,ngmocks-drag-and-drop,reserved,01a2cefb-4137-70a3-8ed2-ca1c5f1a67d2,2027-01-01T02:05:39Z,2027-01-02T02:05:39Z,Simulate a drag across drop targets with transfer data.,https://github.com/help-me-mom/ng-mocks
+idea,aws-amplify/amplify-cli,gen2-appsync-model-table-bindings,reserved,01a2cefa-5857-7d90-90db-31b8b8d96801,2027-01-01T02:06:42Z,2027-01-02T02:06:42Z,Use active AppSync models for Gen 2 table adoption and Lambda bindings.,https://github.com/aws-amplify/amplify-cli/issues/14978
