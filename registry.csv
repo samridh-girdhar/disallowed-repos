@@ -1,7 +1,7 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,earwig/mwparserfromhell,edit-stripped-text-by-source-span,reserved,01a2d434-f636-7371-8f6b-4b7af006b95d,2027-01-02T02:39:07Z,2027-01-03T02:39:07Z,Apply copy edits across wiki markup using stripped text offsets.,https://github.com/earwig/mwparserfromhell
 idea,python-cmd2/cmd2,pager-filter-stack,reserved,01a2d434-fd67-7682-8f39-d1d2f8af0a49,2027-01-02T02:37:45Z,2027-01-03T02:37:45Z,Narrow pager output with nested interactive line filters.,https://github.com/python-cmd2/cmd2
 idea,clickhouse/clickhouse-connect,batch-generated-columns,reserved,01a2d40a-d871-7953-a5e5-3ed9519af043,2027-01-02T02:28:19Z,2027-01-03T02:28:19Z,Preserve generated columns during Alembic batch recreation.,https://github.com/ClickHouse/clickhouse-connect
-idea,earwig/mwparserfromhell,editable-nested-wiki-lists,reserved,01a2d434-f636-7371-8f6b-4b7af006b95d,2027-01-02T02:27:02Z,2027-01-03T02:27:02Z,Parse editable nested wiki lists.,https://github.com/earwig/mwparserfromhell
 idea,gocarina/gocsv,record-layout-roundtrip,reserved,01a2d435-0c1f-7163-85f8-df7393dfbd7a,2027-01-02T02:26:42Z,2027-01-03T02:26:42Z,Keep the original column layout when re-exporting edited CSV rows.,https://github.com/gocarina/gocsv
 idea,fabiocaccamo/python-benedict,jsonpath-rewrite,reserved,01a2d435-11e4-7931-ab08-63903c58e03b,2027-01-02T02:25:35Z,2027-01-03T02:25:35Z,Rewrite or remove JSONPath matches in a detached copy.,https://github.com/fabiocaccamo/python-benedict
 idea,mido/mido,standalone-midi-excerpts,reserved,01a2d434-ff3b-75d2-9acb-69ea763d10a0,2027-01-02T02:25:58Z,2027-01-03T02:25:58Z,Export a self-contained time range with playback state restored.,https://github.com/mido/mido
