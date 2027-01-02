@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,openai/openai-agents-js,agent-tool-usage-breakdown,reserved,01a2d58b-966e-7411-87b0-c839071eb122,2027-01-02T08:54:04Z,2027-01-03T08:54:04Z,Show run usage by agent and nested agent tool call.,https://github.com/openai/openai-agents-js
 idea,akkudoktor-eos/eos,maximum-idle-time-between-appliance-cycles,reserved,01a2d58b-9ad4-7563-ba2e-3b90a88de395,2027-01-02T08:51:46Z,2027-01-03T08:51:46Z,Limit idle time between planned appliance cycles.,https://github.com/Akkudoktor-EOS/EOS
 idea,openai/openai-agents-python,promote-session-branch,reserved,01a2d58b-8270-7c10-961b-5c7f8c6be3bc,2027-01-02T08:45:31Z,2027-01-03T08:45:31Z,Promote a conversation branch while saving the replaced turns on the fork.,https://github.com/openai/openai-agents-python
 idea,actualbudget/actual,preview-envelope-month-end-cleanups,reserved,01a2d578-10bf-73f0-bee9-87d7e951505e,2027-01-02T08:19:15Z,2027-01-03T08:19:15Z,Preview and confirm end of month cleanups for a range of envelope budget months.,https://github.com/actualbudget/actual
