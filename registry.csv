@@ -3163,3 +3163,4 @@ idea,getnikola/nikola,reuse-rendered-elements,reserved,01a2d418-eb98-7240-a2a1-2
 idea,gookit/config,ordered-source-reload,reserved,01a2d435-0e42-7c91-a21d-34d1c5db9d6f,2027-01-02T02:25:23Z,2027-01-03T02:25:23Z,Reload mixed sources in the original order.,https://github.com/gookit/config
 idea,fastavro/fastavro,lazy-binary-values,reserved,01a2d435-0875-7e20-b174-b1aeb1a3ec24,2027-01-02T02:25:57Z,2027-01-03T02:25:57Z,Read nested binary values on demand.,https://github.com/fastavro/fastavro
 idea,tidwall/buntdb,incremental-backups,reserved,01a2d435-068d-7881-97b4-c1ef39df766c,2027-01-02T02:26:20Z,2027-01-03T02:26:20Z,Support incremental backups of a live file database.,https://github.com/tidwall/buntdb
+idea,charmbracelet/glamour,render-standalone-html-tables,reserved,01a2d435-04c5-7532-a71e-03e7da265447,2027-01-02T02:26:50Z,2027-01-03T02:26:50Z,Render standalone HTML tables with the terminal table style.,https://github.com/charmbracelet/glamour
