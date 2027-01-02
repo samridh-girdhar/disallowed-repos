@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,lightkurve/lightkurve,detector-mosaic,reserved,01a2d40a-ea2b-79d0-8283-424c394f513a,2027-01-02T01:40:30Z,2027-01-03T01:40:30Z,Mosaic neighboring target pixel files.,https://github.com/lightkurve/lightkurve
 idea,bluenviron/gortsplib,live-track-selection,reserved,01a2d40a-e110-7be3-9404-2a631caf50e0,2027-01-02T01:40:27Z,2027-01-03T01:40:27Z,Change selected tracks during ongoing playback.,https://github.com/bluenviron/gortsplib
 idea,asticode/go-astits,random-access-program-segments,reserved,01a2d40a-ebfd-7f51-bfd7-f6641ad2e3a2,2027-01-02T01:40:14Z,2027-01-03T01:40:14Z,Segment one live program at timed video random access points.,https://github.com/asticode/go-astits/discussions/61
 idea,hyperium/h2,local-send-priority,reserved,01a2d40a-e674-7112-b88f-fc3c70572a70,2027-01-02T01:40:06Z,2027-01-03T01:40:06Z,Schedule local DATA and shared send credit by stream priority.,https://github.com/hyperium/h2
