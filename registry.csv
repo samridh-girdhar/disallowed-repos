@@ -3125,3 +3125,4 @@ idea,ouonnki/ouonnkitv,episode-position-bookmarks,reserved,01a2d090-976f-77d0-ae
 idea,ng-select/ng-select,responsive-chip-overflow,reserved,01a2d18e-5b3b-7283-9751-6e7f9973a5f6,2027-01-02T06:36:42Z,2027-01-03T06:36:42Z,Fit selected chips and an overflow count on one line.,https://github.com/ng-select/ng-select/issues/1135
 idea,module-federation/core,metro-remote-image-sources,used,01a2d1ad-37a9-7a82-9cb2-06998f7340dd,2027-01-02T06:53:37Z,,Load production Metro images alongside each remote.,https://github.com/module-federation/core
 idea,domainaware/parsedmarc,resume-saved-message-cleanup,used,01a2d090-9a0b-7570-b855-19343ffa06e8,2027-01-02T07:02:12Z,,,https://github.com/domainaware/parsedmarc/discussions/580
+idea,l3tnun/epgstation,mark cancelled rule reservations as recorded,reserved,01a2d547-77b9-77f3-951e-16bd49d1e829,2027-01-02T07:25:13Z,2027-01-03T07:25:13Z,Remember a cancelled program for repeat detection.,https://github.com/l3tnun/EPGStation/issues/473
