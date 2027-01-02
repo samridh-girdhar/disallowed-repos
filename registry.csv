@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,olekukonko/tablewriter,terminal-page-height,reserved,01a2d435-02fb-7682-81f8-7e02dfa4634e,2027-01-02T02:25:09Z,2027-01-03T02:25:09Z,Paginate terminal tables by displayed line count.,https://github.com/olekukonko/tablewriter
 idea,pypa/pipx,atomic-manifest-sync,reserved,01a2d427-2aeb-7a72-987c-a112cc16b64c,2027-01-02T02:15:49Z,2027-01-03T02:15:49Z,Roll back changes across all tools if manifest sync or pruning fails.,https://github.com/pypa/pipx
 idea,clickhouse/clickhouse-connect,projection-with-settings,reserved,01a2d40a-d871-7953-a5e5-3ed9519af043,2027-01-02T02:14:10Z,2027-01-03T02:14:10Z,Round-trip projection settings in SQLAlchemy and Alembic.,https://github.com/ClickHouse/clickhouse-connect
 idea,jmcnamara/xlsxwriter,streamed-chart-reference-caches,reserved,01a2d419-070d-7ed3-9616-51b4d1cc2407,2027-01-02T02:11:15Z,2027-01-03T02:11:15Z,Populate chart caches for named and disjoint ranges on streamed worksheets.,https://github.com/jmcnamara/XlsxWriter/issues/85
