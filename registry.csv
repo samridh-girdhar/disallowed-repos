@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,pysmt/pysmt,export-check-snapshots,reserved,01a2d442-f412-7910-aff9-4c3be34d2291,2027-01-02T02:55:20Z,2027-01-03T02:55:20Z,Export independent queries from incremental SMT-LIB scripts.,https://github.com/pysmt/pysmt
 idea,turbo87/utm,precise-grid-factors,reserved,01a2d442-f1fa-7912-8749-c7dec3ac8180,2027-01-02T02:42:00Z,2027-01-03T02:42:00Z,Return precise convergence and scale with coordinate conversions.,https://github.com/Turbo87/utm
 idea,pypa/packaging,marker-python-version-projection,reserved,01a2d442-dc6e-7ef2-af39-e674b6573965,2027-01-02T02:41:56Z,2027-01-03T02:41:56Z,Find all Python versions where a marker can apply.,https://github.com/pypa/packaging
 idea,ayoisaiah/f2,retarget-symlinks,reserved,01a2d442-eb4c-7bc3-801b-5d0badc35f49,2027-01-02T02:41:37Z,2027-01-03T02:41:37Z,Keep symbolic links pointing to renamed paths.,https://github.com/ayoisaiah/f2
@@ -6,7 +7,6 @@ idea,chinapandaman/pypdfform,extract-pages-together,reserved,01a2d442-f604-76b0-
 idea,canopen-python/canopen,local-sdo-block-download,reserved,01a2d442-e7ab-7c43-aac7-c993529d2c8d,2027-01-02T02:41:18Z,2027-01-03T02:41:18Z,Stream SDO block downloads to a local node.,https://github.com/canopen-python/canopen
 idea,suyashkumar/dicom,lossless-metadata-rewrite,reserved,01a2d442-e448-7021-a47b-45365fca79f6,2027-01-02T02:41:13Z,2027-01-03T02:41:13Z,Rewrite selected metadata while preserving unedited bytes.,https://github.com/suyashkumar/dicom
 idea,josdejong/jsonrepair,preserve-jsonc-comments,reserved,01a2d442-e250-7860-ac59-977e1661454b,2027-01-02T02:41:05Z,2027-01-03T02:41:05Z,Preserve JSONC comments through syntax repairs.,https://github.com/josdejong/jsonrepair
-idea,pysmt/pysmt,nonrecursive-smtlib-datatypes,reserved,01a2d442-f412-7910-aff9-4c3be34d2291,2027-01-02T02:40:58Z,2027-01-03T02:40:58Z,Solve nonrecursive SMT-LIB datatypes with Z3.,https://github.com/pysmt/pysmt
 idea,meeb/django-distill,incremental-local-generation,reserved,01a2d442-e029-7660-9451-5c947c01c37b,2027-01-02T02:40:55Z,2027-01-03T02:40:55Z,Refresh a shared static output directory incrementally.,https://github.com/meeb/django-distill
 idea,alexandredecan/portion,live-rectangular-interval-views,reserved,01a2d442-e982-7392-a4a9-21a58d49bffa,2027-01-02T02:40:50Z,2027-01-03T02:40:50Z,Edit two-dimensional interval maps through live range views.,https://github.com/alexandredecan/portion
 idea,peterbrittain/asciimatics,grapheme-aware-input-and-drawing,reserved,01a2d442-ed3f-74c2-96d7-1525f5a036ac,2027-01-02T02:40:45Z,2027-01-03T02:40:45Z,Keep grapheme clusters intact across drawing and text input.,https://github.com/peterbrittain/asciimatics
