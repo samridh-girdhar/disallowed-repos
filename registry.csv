@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,thomaspoignant/go-feature-flag,batched-audience-targeting,reserved,01a2d41b-2c9e-7aa0-8549-d3b94fa6fa4f,2027-01-02T01:58:42Z,2027-01-03T01:58:42Z,Resolve audience membership in Go flag targeting queries.,https://github.com/thomaspoignant/go-feature-flag/issues/6440
 idea,quietvoid/dovi_tool,full-rpu-json-import,reserved,01a2d40a-edc0-7362-8f35-258fb6827935,2027-01-02T01:58:37Z,2027-01-03T01:58:37Z,Import edited full JSON exports back into RPU files.,https://github.com/quietvoid/dovi_tool/blob/main/README.md
 idea,pelletier/go-toml,Trace validation errors to decoded TOML values and string slices,reserved,01a2d41b-28ec-7901-ac42-f5f5df88b215,2027-01-02T01:58:13Z,2027-01-03T01:58:13Z,Source positions for validation after decoding.,https://github.com/pelletier/go-toml/issues/992
 idea,vega/ts-json-schema-generator,constructor-inference,reserved,01a2d41b-2ac8-7b50-8f2b-fcb20930e5f5,2027-01-02T01:58:10Z,2027-01-03T01:58:10Z,Infer constructor argument tuples and instance types.,https://github.com/vega/ts-json-schema-generator/issues/1016
