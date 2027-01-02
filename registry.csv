@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,pydicom/pynetdicom,storescu-storage-commitment,reserved,01a2d40a-f179-70a1-aa06-287a9df5bd01,2027-01-02T01:40:02Z,2027-01-03T01:40:02Z,Wait for Storage Commitment Push Model results in storescu.,https://github.com/pydicom/pynetdicom
 idea,drewnoakes/metadata-extractor,mp4-sample-description-selection,reserved,01a2d40a-df41-7f80-ad07-0bba5eb444fb,2027-01-02T01:39:59Z,2027-01-03T01:39:59Z,Match samples to the MP4 description they select.,https://github.com/drewnoakes/metadata-extractor/blob/main/docs/formats/MP4.md
 idea,pydicom/pydicom,sequence-item-path-filtering,reserved,01a2d40a-e2c7-7822-81e2-86f64df6a177,2027-01-02T01:39:55Z,2027-01-03T01:39:55Z,Read selected fields in sequence items without loading unrelated values.,https://github.com/pydicom/pydicom
 idea,google/go-jsonnet,jsonnetfmt-unused-locals,reserved,01a2d40a-e4b0-7fc1-bca3-d7dade38dae0,2027-01-02T01:39:45Z,2027-01-03T01:39:45Z,Remove unused local bindings during formatting.,https://github.com/google/go-jsonnet/tree/master/formatter
