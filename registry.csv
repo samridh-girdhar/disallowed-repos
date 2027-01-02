@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,emersion/go-imap,imapmemserver-user-snapshots,reserved,01a2d3fb-6655-7db3-b264-1ea1412095b5,2027-01-02T01:49:08Z,2027-01-03T01:49:08Z,Save and restore an in-memory user’s mailbox state for repeatable integration tests.,https://github.com/emersion/go-imap/blob/v2/imapserver/imapmemserver/user.go
 idea,wundergraph/graphql-go-tools,defer-per-occurrence,reserved,01a2d40a-db62-7602-a648-5f28367a9eb7,2027-01-02T01:41:36Z,2027-01-03T01:41:36Z,Opt in to indexed pending entries for deferred GraphQL results.,https://github.com/wundergraph/graphql-go-tools
 idea,snowflakedb/snowflake-connector-python,scroll-chunked-results,reserved,01a2d40a-dd7e-7821-8bf7-13cafce261d8,2027-01-02T01:40:41Z,2027-01-03T01:40:41Z,Scroll within chunked results on sync and async cursors.,https://github.com/snowflakedb/snowflake-connector-python
 idea,python-control/python-control,multirate-sampled-data,reserved,01a2d40a-efb7-71d2-ae68-321d85c71fff,2027-01-02T01:40:33Z,2027-01-03T01:40:33Z,Simulate sampled-data networks with multiple clocks.,https://github.com/python-control/python-control
