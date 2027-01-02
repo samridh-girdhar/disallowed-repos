@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,wundergraph/graphql-go-tools,protobuf-map-entries,reserved,01a2d40a-db62-7602-a648-5f28367a9eb7,2027-01-02T06:19:01Z,2027-01-03T06:19:01Z,Round-trip protobuf maps through GraphQL entry lists.,https://github.com/wundergraph/graphql-go-tools
 idea,asticode/go-astits,random-access-program-segments,reserved,01a2d40a-ebfd-7f51-bfd7-f6641ad2e3a2,2027-01-02T06:12:22Z,2027-01-03T06:12:22Z,Segment one live program at timed video random access points.,https://github.com/asticode/go-astits/discussions/61
 idea,dnscontrol/dnscontrol,versioned-shared-bunny-scripts,reserved,01a2d40a-e865-7f33-8285-a99801ddc52d,2027-01-02T06:12:02Z,2027-01-03T06:12:02Z,Share versioned Bunny DNS scripts across zones.,https://github.com/DNSControl/dnscontrol/issues/5182
 idea,pysmt/pysmt,export-check-snapshots,reserved,01a2d442-f412-7910-aff9-4c3be34d2291,2027-01-02T02:55:20Z,2027-01-03T02:55:20Z,Export independent queries from incremental SMT-LIB scripts.,https://github.com/pysmt/pysmt
