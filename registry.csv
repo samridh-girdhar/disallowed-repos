@@ -3126,3 +3126,4 @@ idea,ng-select/ng-select,responsive-chip-overflow,reserved,01a2d18e-5b3b-7283-97
 idea,module-federation/core,metro-remote-image-sources,used,01a2d1ad-37a9-7a82-9cb2-06998f7340dd,2027-01-02T06:53:37Z,,Load production Metro images alongside each remote.,https://github.com/module-federation/core
 idea,domainaware/parsedmarc,resume-saved-message-cleanup,used,01a2d090-9a0b-7570-b855-19343ffa06e8,2027-01-02T07:02:12Z,,,https://github.com/domainaware/parsedmarc/discussions/580
 idea,l3tnun/epgstation,mark cancelled rule reservations as recorded,reserved,01a2d547-77b9-77f3-951e-16bd49d1e829,2027-01-02T07:25:13Z,2027-01-03T07:25:13Z,Remember a cancelled program for repeat detection.,https://github.com/l3tnun/EPGStation/issues/473
+idea,alexpfau/calendar-card-pro,multi-list-todo-add,reserved,01a2d547-49f1-7a63-8293-9b723eea9365,2027-01-02T07:25:17Z,2027-01-03T07:25:17Z,Adding a new to-do to several lists at once.,https://github.com/alexpfau/calendar-card-pro
