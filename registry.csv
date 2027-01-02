@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,miniscruff/changie,reversible-batch-archives,reserved,01a2d3ec-eb2a-7d42-9f32-103840c0e958,2027-01-02T01:07:29Z,2027-01-03T01:07:29Z,Undo an archived release batch.,https://github.com/miniscruff/changie
 idea,langwatch/langwatch,rerun-one-scenario-in-saved-run-plan,used,17607ae1-5bf0-4c1a-8b9d-22961e83227d,2026-12-29T06:23:45Z,,Rerun one scenario within its existing saved plan.,https://github.com/langwatch/langwatch/issues/8649
 idea,entropy-cloud/nop-entropy,job-overlay-cancellation-accounting,reserved,6c87dba5-b194-448a-afb4-bda050efa42b,2026-12-27T06:36:37Z,2026-12-28T06:36:37Z,Assigned repository. Scheduled job overlay accounting.,https://github.com/entropy-cloud/nop-entropy
 idea,help-me-mom/ng-mocks,lazy-route-array-mock-policy,reserved,01a2b62a-0c5a-73d0-9c66-2646f0e92282,2026-12-27T06:26:07Z,2026-12-28T06:26:07Z,Assigned repository. Mock policy for lazy route arrays.,https://github.com/help-me-mom/ng-mocks
