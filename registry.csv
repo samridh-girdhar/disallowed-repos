@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,mido/mido,standalone-midi-excerpts,reserved,01a2d434-ff3b-75d2-9acb-69ea763d10a0,2027-01-02T02:25:58Z,2027-01-03T02:25:58Z,Export a self-contained time range with playback state restored.,https://github.com/mido/mido
 idea,jquast/blessed,bracketed-paste-stream,reserved,01a2d435-1013-7443-a234-fc9934a8c209,2027-01-02T02:25:50Z,2027-01-03T02:25:50Z,Preserve bracketed paste events across reads and queries.,https://github.com/jquast/blessed
 idea,alexbol99/flatten-js,partition-intersecting-paths,reserved,01a2d434-fb44-78f2-bc54-bb3aef6c5ac9,2027-01-02T02:25:34Z,2027-01-03T02:25:34Z,Partition polygons along intersecting paths.,https://github.com/alexbol99/flatten-js
 idea,zerosteiner/rule-engine,expression-evaluation-trace,reserved,01a2d435-0a31-7220-97ab-0cfa624d0417,2027-01-02T02:25:27Z,2027-01-03T02:25:27Z,Explain evaluations with source spans and per-expression visits.,https://github.com/zerosteiner/rule-engine
