@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,go-spatial/tegola,cache-selected-tile-queries,reserved,01a2d41b-1ccf-7633-89c8-588a695b3dd2,2027-01-02T01:58:01Z,2027-01-03T01:58:01Z,Opt in to caching a finite list of map tile queries.,https://github.com/go-spatial/tegola/issues/1074
 idea,laspy/laspy,copc-query-export,reserved,01a2d41b-229c-7e62-a9ba-9704946e8a24,2027-01-02T01:57:58Z,2027-01-03T01:57:58Z,Export a spatial query while retaining the source octree and pages.,https://github.com/laspy/laspy/blob/b4e14088d24e7e23f72fd9d33d61f63a9668cb74/laspy/copc.py
 idea,frictionlessdata/frictionless-py,reproducible-offline-zip,reserved,01a2d41b-1aec-79c1-843c-b4e3a193fe97,2027-01-02T01:57:52Z,2027-01-03T01:57:52Z,Publish self-contained ZIP packages for offline use.,https://github.com/frictionlessdata/frictionless-py/issues/1280
 idea,folbricht/routedns,local-zone-files,reserved,01a2d41b-129b-72d0-acbc-f0cfb43dc281,2027-01-02T01:57:48Z,2027-01-03T01:57:48Z,Serve local answers from reloadable zone files.,https://github.com/folbricht/routedns/issues/246
