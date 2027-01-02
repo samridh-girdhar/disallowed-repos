@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,aws-amplify/amplify-cli,gen2-cognito-feature-plan-parity,reserved,01a2d59e-659e-7f80-80bc-3960e2952414,2027-01-02T09:09:13Z,2027-01-03T09:09:13Z,Keep Cognito feature tiers and sign-in settings aligned during Gen 2 migration.,https://github.com/aws-amplify/amplify-cli/issues/15027
 idea,akkudoktor-eos/eos,weekly-presence-absences,reserved,01a2d58b-aa5e-7081-a544-b3619a928db8,2027-01-02T08:55:28Z,2027-01-03T08:55:28Z,Report weekly absences and early returns in the presence forecast.,https://github.com/Akkudoktor-EOS/EOS
 idea,openai/openai-agents-js,agent-tool-usage-breakdown,reserved,01a2d58b-966e-7411-87b0-c839071eb122,2027-01-02T08:54:04Z,2027-01-03T08:54:04Z,Show run usage by agent and nested agent tool call.,https://github.com/openai/openai-agents-js
 idea,akkudoktor-eos/eos,maximum-idle-time-between-appliance-cycles,reserved,01a2d58b-9ad4-7563-ba2e-3b90a88de395,2027-01-02T08:51:46Z,2027-01-03T08:51:46Z,Limit idle time between planned appliance cycles.,https://github.com/Akkudoktor-EOS/EOS
