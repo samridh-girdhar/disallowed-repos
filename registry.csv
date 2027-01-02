@@ -3087,7 +3087,7 @@ idea,yazelix/nova,Keep the settings popup usable when a config file is broken,no
 idea,domainaware/parsedmarc,local-reporting-days,reserved,01a2d1ac-b107-74c0-a0bf-a5207ab485a3,2027-01-01T14:37:57Z,2027-01-02T14:37:57Z,,https://github.com/domainaware/parsedmarc
 idea,growilabs/growi,unread-activity-on-bookmarks,reserved,01a2d1ad-c16d-75d3-916f-e9e27574bd59,2027-01-02T06:17:05Z,2027-01-03T06:17:05Z,Catch up on revisions and comments in personal bookmarks.,https://github.com/growilabs/growi
 idea,yazelix/nova,Merge Zellij plugin entries by block in Nova,note,01a2d1ae-4882-7b33-b5ec-58d1e072cd4d,2027-01-01T14:51:38+00:00,,Earlier task already covered plugin sidecar block handling.,https://github.com/yazelix/nova
-idea,yazelix/nova,Preserve TOML comments when saving or resetting settings,reserved,01a2d1ac-28c9-7fa0-a06c-a2633cdeef82,2027-01-01T14:50:47+00:00,2027-01-02T14:50:47+00:00,Assigned repository. Retain user notes and untouched TOML during inline settings edits.,https://github.com/yazelix/nova
+idea,yazelix/nova,Preserve TOML comments when saving or resetting settings,used,01a2d1ac-28c9-7fa0-a06c-a2633cdeef82,2027-01-02T08:52:51+00:00,,Verified delivery.,https://github.com/yazelix/nova
 idea,yazelix/nova,Recover failed startup picker handoffs in Nova,used,01a2d1ae-4882-7b33-b5ec-58d1e072cd4d,2027-01-02T07:55:25+00:00,,Verified delivery.,https://github.com/yazelix/nova
 idea,domainaware/parsedmarc,replay-saved-report-exports,used,01a2cef1-965c-7ec1-aaee-6670a039356f,2027-01-01T15:14:36Z,,,https://github.com/domainaware/parsedmarc
 idea,ffroliva/gflow-cli,offline-media-lineage,reserved,01a2ceca-2740-7110-a1f7-30b0e809ea3b,2027-01-01T15:31:01Z,2027-01-02T15:31:01Z,,https://github.com/ffroliva/gflow-cli
