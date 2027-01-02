@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,gkjohnson/three-bvh-csg,simplify-coplanar-faces,reserved,01a2d41b-2475-7173-9bff-839e5add5242,2027-01-02T01:57:04Z,2027-01-03T01:57:04Z,Simplify coplanar patches while preserving seams and holes.,https://github.com/gkjohnson/three-bvh-csg/issues/96
 idea,agronholm/sqlacodegen,reuse-orm-names-on-regeneration,reserved,01a2d418-f4c1-7fc1-81f5-2a9b4a476502,2027-01-02T01:55:45Z,2027-01-03T01:55:45Z,Keep edited Python names from previous ORM output when regenerating models.,https://github.com/agronholm/sqlacodegen
 idea,jmcnamara/xlsxwriter,saved-pivot-results,reserved,01a2d419-070d-7ed3-9616-51b4d1cc2407,2027-01-02T01:55:20Z,2027-01-03T01:55:20Z,Save a populated pivot report for readers without refresh support.,https://github.com/jmcnamara/XlsxWriter/issues/1231
 idea,cel-expr/cel-go,scope-safe-inlining,reserved,01a2d418-d92e-7d71-9a86-b2404990d931,2027-01-02T01:54:33Z,2027-01-03T01:54:33Z,Keep names in scope when inlining definitions under comprehensions.,https://github.com/cel-expr/cel-go/issues/1802
