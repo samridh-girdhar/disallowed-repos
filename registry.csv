@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,josdejong/jsonrepair,preserve-jsonc-comments,reserved,01a2d442-e250-7860-ac59-977e1661454b,2027-01-02T02:41:05Z,2027-01-03T02:41:05Z,Preserve JSONC comments through syntax repairs.,https://github.com/josdejong/jsonrepair
 idea,pysmt/pysmt,nonrecursive-smtlib-datatypes,reserved,01a2d442-f412-7910-aff9-4c3be34d2291,2027-01-02T02:40:58Z,2027-01-03T02:40:58Z,Solve nonrecursive SMT-LIB datatypes with Z3.,https://github.com/pysmt/pysmt
 idea,meeb/django-distill,incremental-local-generation,reserved,01a2d442-e029-7660-9451-5c947c01c37b,2027-01-02T02:40:55Z,2027-01-03T02:40:55Z,Refresh a shared static output directory incrementally.,https://github.com/meeb/django-distill
 idea,alexandredecan/portion,live-rectangular-interval-views,reserved,01a2d442-e982-7392-a4a9-21a58d49bffa,2027-01-02T02:40:50Z,2027-01-03T02:40:50Z,Edit two-dimensional interval maps through live range views.,https://github.com/alexandredecan/portion
