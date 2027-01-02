@@ -3087,7 +3087,7 @@ idea,conduitio/conduit,per-pipeline-poison-record-bound,reserved,01a2d192-7273-7
 idea,yazelix/nova,Consistent root settings during launch and inspection,used,01a2d18e-0fa8-7fb2-b342-35fa141122ca,2027-01-02T07:07:57+00:00,,Verified.,https://github.com/yazelix/nova
 idea,yazelix/nova,Restore live appearance changes safely when a save fails,used,01a2d191-843a-7b51-969d-abc915d66557,2027-01-01T19:51:25+00:00,,Verified delivery.,https://github.com/yazelix/nova
 idea,yazelix/nova,Keep the settings popup usable when a config file is broken,note,01a2d1ac-28c9-7fa0-a06c-a2633cdeef82,2027-01-01T14:50:47+00:00,,Prior scope already covered settings popup file recovery.,https://github.com/yazelix/nova
-idea,growilabs/growi,unread-activity-on-bookmarks,reserved,01a2d1ad-c16d-75d3-916f-e9e27574bd59,2027-01-02T06:17:05Z,2027-01-03T06:17:05Z,Catch up on revisions and comments in personal bookmarks.,https://github.com/growilabs/growi
+idea,growilabs/growi,unread-activity-on-bookmarks,used,01a2d1ad-c16d-75d3-916f-e9e27574bd59,2027-01-02T11:21:15Z,,Catch up on revisions and comments in personal bookmarks.,https://github.com/growilabs/growi
 idea,yazelix/nova,Merge Zellij plugin entries by block in Nova,note,01a2d1ae-4882-7b33-b5ec-58d1e072cd4d,2027-01-01T14:51:38+00:00,,Earlier task already covered plugin sidecar block handling.,https://github.com/yazelix/nova
 idea,yazelix/nova,Preserve TOML comments when saving or resetting settings,used,01a2d1ac-28c9-7fa0-a06c-a2633cdeef82,2027-01-02T08:52:51+00:00,,Verified delivery.,https://github.com/yazelix/nova
 idea,yazelix/nova,Recover failed startup picker handoffs in Nova,used,01a2d1ae-4882-7b33-b5ec-58d1e072cd4d,2027-01-02T07:55:25+00:00,,Verified delivery.,https://github.com/yazelix/nova
