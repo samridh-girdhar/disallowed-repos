@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,earwig/mwparserfromhell,editable-nested-wiki-lists,reserved,01a2d434-f636-7371-8f6b-4b7af006b95d,2027-01-02T02:27:02Z,2027-01-03T02:27:02Z,Parse editable nested wiki lists.,https://github.com/earwig/mwparserfromhell
 idea,gocarina/gocsv,record-layout-roundtrip,reserved,01a2d435-0c1f-7163-85f8-df7393dfbd7a,2027-01-02T02:26:42Z,2027-01-03T02:26:42Z,Keep the original column layout when re-exporting edited CSV rows.,https://github.com/gocarina/gocsv
 idea,python-cmd2/cmd2,command-set-groups,reserved,01a2d434-fd67-7682-8f39-d1d2f8af0a49,2027-01-02T02:26:04Z,2027-01-03T02:26:04Z,Load and unload interdependent command sets together.,https://github.com/python-cmd2/cmd2
 idea,fabiocaccamo/python-benedict,jsonpath-query-locations,reserved,01a2d435-11e4-7931-ab08-63903c58e03b,2027-01-02T02:25:35Z,2027-01-03T02:25:35Z,Query JSON data and return normalized paths with matches.,https://github.com/fabiocaccamo/python-benedict
