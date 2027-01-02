@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,zerosteiner/rule-engine,expression-evaluation-trace,reserved,01a2d435-0a31-7220-97ab-0cfa624d0417,2027-01-02T02:25:27Z,2027-01-03T02:25:27Z,Explain evaluations with source spans and per-expression visits.,https://github.com/zerosteiner/rule-engine
 idea,olekukonko/tablewriter,terminal-page-height,reserved,01a2d435-02fb-7682-81f8-7e02dfa4634e,2027-01-02T02:25:09Z,2027-01-03T02:25:09Z,Paginate terminal tables by displayed line count.,https://github.com/olekukonko/tablewriter
 idea,pypa/pipx,atomic-manifest-sync,reserved,01a2d427-2aeb-7a72-987c-a112cc16b64c,2027-01-02T02:15:49Z,2027-01-03T02:15:49Z,Roll back changes across all tools if manifest sync or pruning fails.,https://github.com/pypa/pipx
 idea,clickhouse/clickhouse-connect,projection-with-settings,reserved,01a2d40a-d871-7953-a5e5-3ed9519af043,2027-01-02T02:14:10Z,2027-01-03T02:14:10Z,Round-trip projection settings in SQLAlchemy and Alembic.,https://github.com/ClickHouse/clickhouse-connect
