@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,pelletier/go-toml,Trace validation errors to decoded TOML values and string slices,reserved,01a2d41b-28ec-7901-ac42-f5f5df88b215,2027-01-02T01:58:13Z,2027-01-03T01:58:13Z,Source positions for validation after decoding.,https://github.com/pelletier/go-toml/issues/992
 idea,vega/ts-json-schema-generator,constructor-inference,reserved,01a2d41b-2ac8-7b50-8f2b-fcb20930e5f5,2027-01-02T01:58:10Z,2027-01-03T01:58:10Z,Infer constructor argument tuples and instance types.,https://github.com/vega/ts-json-schema-generator/issues/1016
 idea,go-spatial/tegola,cache-selected-tile-queries,reserved,01a2d41b-1ccf-7633-89c8-588a695b3dd2,2027-01-02T01:58:01Z,2027-01-03T01:58:01Z,Opt in to caching a finite list of map tile queries.,https://github.com/go-spatial/tegola/issues/1074
 idea,laspy/laspy,copc-query-export,reserved,01a2d41b-229c-7e62-a9ba-9704946e8a24,2027-01-02T01:57:58Z,2027-01-03T01:57:58Z,Export a spatial query while retaining the source octree and pages.,https://github.com/laspy/laspy/blob/b4e14088d24e7e23f72fd9d33d61f63a9668cb74/laspy/copc.py
