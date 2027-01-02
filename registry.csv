@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,caioricciuti/duck-ui,shared-query-scheduling,reserved,01a2d41b-14c6-7573-8e1c-f675c126c43d,2027-01-02T01:57:22Z,2027-01-03T01:57:22Z,Keep guest queries and table refreshes from interrupting each other.,https://github.com/caioricciuti/duck-ui/blob/bbaafbfecf15b7c3ee6de0c35d82f78fd0b9b3a8/src/services/collaboration/peerHost.ts
 idea,unjs/unstorage,offline-sync,reserved,01a2d41b-20c5-7bf3-91c4-fa989e3e576a,2027-01-02T01:57:10Z,2027-01-03T01:57:10Z,Reconcile offline changes with a remote store.,https://github.com/unjs/unstorage/issues/440
 idea,gkjohnson/three-bvh-csg,simplify-coplanar-faces,reserved,01a2d41b-2475-7173-9bff-839e5add5242,2027-01-02T01:57:04Z,2027-01-03T01:57:04Z,Simplify coplanar patches while preserving seams and holes.,https://github.com/gkjohnson/three-bvh-csg/issues/96
 idea,agronholm/sqlacodegen,reuse-orm-names-on-regeneration,reserved,01a2d418-f4c1-7fc1-81f5-2a9b4a476502,2027-01-02T01:55:45Z,2027-01-03T01:55:45Z,Keep edited Python names from previous ORM output when regenerating models.,https://github.com/agronholm/sqlacodegen
