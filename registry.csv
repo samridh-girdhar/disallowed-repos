@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,openplayerjs/openplayerjs,ssai-content-time-seeks,reserved,01a2d3fb-6f85-7761-97d4-e6c61892d5e8,2027-01-02T01:23:18Z,2027-01-03T01:23:18Z,Seek by content time in stitched video while playing unwatched breaks.,https://github.com/openplayerjs/openplayerjs
 idea,foblex/f-flow,segment-node-avoidance,reserved,01a2d3fb-53e1-7ce3-95fa-ea0afcc81382,2027-01-02T01:23:14Z,2027-01-03T01:23:14Z,Route segment connections around designated nodes.,https://github.com/Foblex/f-flow
 idea,openlawlibrary/pygls,client-editor-snapshot-sync,reserved,01a2d3fb-81f9-7f11-b8b6-f536bc723989,2027-01-02T01:23:11Z,2027-01-03T01:23:11Z,Sync editor snapshots through the language client.,https://github.com/openlawlibrary/pygls/issues/480
 idea,emersion/go-imap,server-thread-references-and-orderedsubject,reserved,01a2d3fb-6655-7db3-b264-1ea1412095b5,2027-01-02T01:22:22Z,2027-01-03T01:22:22Z,Thread matching messages on the IMAP server.,https://github.com/emersion/go-imap/issues/498
