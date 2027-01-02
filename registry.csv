@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,spf13/pflag,independent-flagset-clones,reserved,01a2d442-de5e-7c50-b631-9f29df7a5355,2027-01-02T02:40:09Z,2027-01-03T02:40:09Z,Allow independent copies of configured flag sets.,https://github.com/spf13/pflag
 idea,earwig/mwparserfromhell,edit-stripped-text-by-source-span,reserved,01a2d434-f636-7371-8f6b-4b7af006b95d,2027-01-02T02:39:07Z,2027-01-03T02:39:07Z,Apply copy edits across wiki markup using stripped text offsets.,https://github.com/earwig/mwparserfromhell
 idea,python-cmd2/cmd2,pager-filter-stack,reserved,01a2d434-fd67-7682-8f39-d1d2f8af0a49,2027-01-02T02:37:45Z,2027-01-03T02:37:45Z,Narrow pager output with nested interactive line filters.,https://github.com/python-cmd2/cmd2
 idea,clickhouse/clickhouse-connect,batch-generated-columns,reserved,01a2d40a-d871-7953-a5e5-3ed9519af043,2027-01-02T02:28:19Z,2027-01-03T02:28:19Z,Preserve generated columns during Alembic batch recreation.,https://github.com/ClickHouse/clickhouse-connect
