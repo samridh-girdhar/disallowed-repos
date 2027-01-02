@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,asticode/go-astits,random-access-program-segments,reserved,01a2d40a-ebfd-7f51-bfd7-f6641ad2e3a2,2027-01-02T01:40:14Z,2027-01-03T01:40:14Z,Segment one live program at timed video random access points.,https://github.com/asticode/go-astits/discussions/61
 idea,hyperium/h2,local-send-priority,reserved,01a2d40a-e674-7112-b88f-fc3c70572a70,2027-01-02T01:40:06Z,2027-01-03T01:40:06Z,Schedule local DATA and shared send credit by stream priority.,https://github.com/hyperium/h2
 idea,pydicom/pynetdicom,storescu-storage-commitment,reserved,01a2d40a-f179-70a1-aa06-287a9df5bd01,2027-01-02T01:40:02Z,2027-01-03T01:40:02Z,Wait for Storage Commitment Push Model results in storescu.,https://github.com/pydicom/pynetdicom
 idea,drewnoakes/metadata-extractor,mp4-sample-description-selection,reserved,01a2d40a-df41-7f80-ad07-0bba5eb444fb,2027-01-02T01:39:59Z,2027-01-03T01:39:59Z,Match samples to the MP4 description they select.,https://github.com/drewnoakes/metadata-extractor/blob/main/docs/formats/MP4.md
