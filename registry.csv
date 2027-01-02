@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,jmcnamara/xlsxwriter,saved-pivot-results,reserved,01a2d419-070d-7ed3-9616-51b4d1cc2407,2027-01-02T01:55:20Z,2027-01-03T01:55:20Z,Save a populated pivot report for readers without refresh support.,https://github.com/jmcnamara/XlsxWriter/issues/1231
 idea,cel-expr/cel-go,scope-safe-inlining,reserved,01a2d418-d92e-7d71-9a86-b2404990d931,2027-01-02T01:54:33Z,2027-01-03T01:54:33Z,Keep names in scope when inlining definitions under comprehensions.,https://github.com/cel-expr/cel-go/issues/1802
 idea,protomaps/go-pmtiles,png-pyramid-overviews,reserved,01a2d409-d459-7362-be77-75879dbedd17,2027-01-02T01:54:04Z,2027-01-03T01:54:04Z,Generate missing parent tiles for sparse PNG archives.,https://github.com/protomaps/go-pmtiles/blob/628d00456d37521cc28e8d68501185287571c79f/pmtiles/tile_id.go
 idea,python-control/python-control,waypoint-arrival-windows,reserved,01a2d40a-efb7-71d2-ae68-321d85c71fff,2027-01-02T01:52:54Z,2027-01-03T01:52:54Z,Plan flat trajectories with waypoint arrival windows.,https://github.com/python-control/python-control
