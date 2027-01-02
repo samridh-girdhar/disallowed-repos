@@ -3203,3 +3203,4 @@ idea,fastled/fastled,stream-indexed-autodesk-flc,used,01a2d59c-e1f2-7c31-93f0-39
 idea,janosmiko/lfk,describe-nested-folds,used,01a2d55f-f23c-7250-a983-1e53257b4e94,2027-01-02T18:03:46+00:00,,Fold nested sections in the Describe viewer.,https://github.com/janosmiko/lfk
 idea,keploy/keploy,base-path-named-examples,used,01a2d59c-a5ba-7dd1-b79c-6e5466e2931d,2027-01-02T18:21:16Z,,Replay test sets with named examples against a base path.,https://github.com/keploy/keploy
 repo,joewalnes/websocketd,,reserved,01a2d7cb-1ef7-7e31-96e3-e2dfcc680ff8,2027-01-02T19:24:47Z,2027-01-03T19:24:47Z,,https://github.com/joewalnes/websocketd
+idea,akkudoktor-eos/eos,ev-high-charge-holding-cost,reserved,01a2d828-813b-72a2-a3c2-6697c818d3e1,2027-01-02T20:50:04Z,2027-01-03T20:50:04Z,Account for time spent at high charge when planning EV charging.,https://github.com/Akkudoktor-EOS/EOS
