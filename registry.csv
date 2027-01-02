@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,grafviktor/goto,pair-embedded-sessions,reserved,01a2d409-c1bb-7871-b066-276c8509a97c,2027-01-02T01:38:49Z,2027-01-03T01:38:49Z,Show two running sessions side by side in one tab.,https://github.com/grafviktor/goto/issues/181
 idea,quic-go/webtransport-go,bounded-transport-connection-pooling,reserved,01a2d409-e68e-7fd0-92f2-4a91a82bbd87,2027-01-02T01:38:38Z,2027-01-03T01:38:38Z,Reuse and bound client connections automatically across Transport.Dial calls.,https://github.com/quic-go/webtransport-go
 idea,protomaps/go-pmtiles,incremental-http-sync,reserved,01a2d409-d459-7362-be77-75879dbedd17,2027-01-02T01:38:26Z,2027-01-03T01:38:26Z,Correct incremental archive sync over HTTP ranges.,https://github.com/protomaps/go-pmtiles/blob/628d00456d37521cc28e8d68501185287571c79f/pmtiles/sync.go
 idea,pyexcel/pyexcel,per-stream-resource-ownership,reserved,01a2d409-cb07-7693-9680-433d53a882b7,2027-01-02T01:38:21Z,2027-01-03T01:38:21Z,Release resources independently for each streaming read or conversion.,https://github.com/pyexcel/pyexcel
