@@ -3202,3 +3202,4 @@ idea,mattermost/mattermost-mobile,share-post-link-multiple-conversations,used,01
 idea,fastled/fastled,stream-indexed-autodesk-flc,used,01a2d59c-e1f2-7c31-93f0-3941065d79e7,2027-01-02T18:02:23Z,,Stream Autodesk FLC animations to LED matrices.,https://github.com/FastLED/FastLED
 idea,janosmiko/lfk,describe-nested-folds,used,01a2d55f-f23c-7250-a983-1e53257b4e94,2027-01-02T18:03:46+00:00,,Fold nested sections in the Describe viewer.,https://github.com/janosmiko/lfk
 idea,keploy/keploy,base-path-named-examples,used,01a2d59c-a5ba-7dd1-b79c-6e5466e2931d,2027-01-02T18:21:16Z,,Replay test sets with named examples against a base path.,https://github.com/keploy/keploy
+repo,joewalnes/websocketd,,reserved,01a2d7cb-1ef7-7e31-96e3-e2dfcc680ff8,2027-01-02T19:24:47Z,2027-01-03T19:24:47Z,,https://github.com/joewalnes/websocketd
