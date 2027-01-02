@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,clickhouse/clickhouse-connect,projection-with-settings,reserved,01a2d40a-d871-7953-a5e5-3ed9519af043,2027-01-02T02:14:10Z,2027-01-03T02:14:10Z,Round-trip projection settings in SQLAlchemy and Alembic.,https://github.com/ClickHouse/clickhouse-connect
 idea,jmcnamara/xlsxwriter,streamed-chart-reference-caches,reserved,01a2d419-070d-7ed3-9616-51b4d1cc2407,2027-01-02T02:11:15Z,2027-01-03T02:11:15Z,Populate chart caches for named and disjoint ranges on streamed worksheets.,https://github.com/jmcnamara/XlsxWriter/issues/85
 idea,tishka17/aiogram_dialog,named-child-results,reserved,01a2d427-21ba-76e3-8c01-9255d9fe6f03,2027-01-02T02:11:08Z,2027-01-03T02:11:08Z,Return child dialog results to named handlers in the calling scope.,https://github.com/tishka17/aiogram_dialog/issues/429
 idea,salib/salib,batched-sobol-analysis,reserved,01a2d427-18b9-7ca1-9aa3-36a2abb2b818,2027-01-02T02:11:05Z,2027-01-03T02:11:05Z,Run Sobol sampling and sensitivity analysis in batches.,https://github.com/SALib/SALib
