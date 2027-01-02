@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,chinapandaman/pypdfform,extract-pages-together,reserved,01a2d442-f604-76b0-8357-6186a22c0148,2027-01-02T02:41:22Z,2027-01-03T02:41:22Z,Keep selected PDF pages together as one navigable form.,https://github.com/chinapandaman/PyPDFForm
 idea,canopen-python/canopen,local-sdo-block-download,reserved,01a2d442-e7ab-7c43-aac7-c993529d2c8d,2027-01-02T02:41:18Z,2027-01-03T02:41:18Z,Stream SDO block downloads to a local node.,https://github.com/canopen-python/canopen
 idea,suyashkumar/dicom,lossless-metadata-rewrite,reserved,01a2d442-e448-7021-a47b-45365fca79f6,2027-01-02T02:41:13Z,2027-01-03T02:41:13Z,Rewrite selected metadata while preserving unedited bytes.,https://github.com/suyashkumar/dicom
 idea,josdejong/jsonrepair,preserve-jsonc-comments,reserved,01a2d442-e250-7860-ac59-977e1661454b,2027-01-02T02:41:05Z,2027-01-03T02:41:05Z,Preserve JSONC comments through syntax repairs.,https://github.com/josdejong/jsonrepair
