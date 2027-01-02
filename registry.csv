@@ -3052,7 +3052,7 @@ idea,benzino77/tasmocompiler,restart-in-progress-with-edits,used,01a2ceca-1ff6-7
 idea,keploy/keploy,report-merge-partial-reruns,dropped,01a2ceca-631a-75f0-b2b6-66bd3d9126bd,2027-01-01T09:33:54Z,,Released after review.,https://github.com/keploy/keploy
 idea,janosmiko/lfk,explorer-multi-column-sort,used,01a2ceca-18f4-7d92-b23e-12aaaac463a9,2027-01-01T01:10:47Z,,Sort resource lists by multiple columns in order of priority.,https://github.com/janosmiko/lfk
 idea,ng-select/ng-select,apply-multiselect-draft,used,01a2cecb-2a34-7963-a62d-9b5425b9b59c,2027-01-01T05:14:14Z,,Apply or discard pending multiselect edits from a footer.,https://github.com/ng-select/ng-select/issues/1838
-idea,aws-amplify/amplify-cli,gen2-storage-overrides,reserved,01a2ceca-306b-7fd2-a72d-14dd1f522dc1,2027-01-01T17:12:22Z,2027-01-02T17:12:22Z,Carry bucket and table overrides into Gen 2 storage.,https://github.com/aws-amplify/amplify-cli/issues/14640
+idea,aws-amplify/amplify-cli,gen2-storage-overrides,reserved,01a2ceca-306b-7fd2-a72d-14dd1f522dc1,2027-01-02T06:26:07Z,2027-01-03T06:26:07Z,Carry bucket and table overrides into Gen 2 storage.,https://github.com/aws-amplify/amplify-cli/issues/14640
 idea,werf/werf,review-saved-meta-repo-migration-plans,used,01a2ceca-f4c1-7a63-80ea-2178865519ba,2027-01-01T17:43:43Z,,Review and apply metadata migration plans.,https://github.com/werf/werf
 idea,domainaware/parsedmarc,watch-local-report-files,used,01a2ceca-2ae8-7980-b9e1-0e7ed63d7a9a,2027-01-01T19:56:25Z,,,https://github.com/domainaware/parsedmarc/issues/570
 idea,fastled/fastled,interleaved-mp4-avc-sample-extraction,reserved,01a2ceca-16df-79a1-beab-b225996e16e1,2027-01-01T01:11:27Z,2027-01-02T01:11:27Z,Extract H.264 video from interleaved MP4 files.,https://github.com/FastLED/FastLED
