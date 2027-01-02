@@ -3096,7 +3096,6 @@ idea,domainaware/parsedmarc,ses-s3-mailbox,used,01a2ce97-26a7-7303-b6e1-e336536b
 idea,weftcut/weftcut,clip-selection-clipboard,used,01a2c474-a773-7a61-b61f-8e4029b03905,2027-01-01T10:00:03Z,,,
 idea,crowi/crowi,page-notification-inbox,used,01a2d082-b97a-7563-9bf3-2d7ea60a86cc,2027-01-01T19:20:52Z,,Review grouped page notifications and mark just the unchanged ones read from the CLI.,https://github.com/crowi/crowi/tree/d5e3cf8969a6baec5112b67da2d3016c27e5bffa
 idea,ouonnki/ouonnkitv,synced-favorite-collections,used,01a2d082-5f71-74e2-aa9c-8a7d6a73676a,2027-01-01T14:51:00Z,,Organize favorites into synced collections.,https://github.com/Ouonnki/OuonnkiTV
-idea,help-me-mom/ng-mocks,ngmocks-by-role-selector,reserved,01a2d082-a462-70c1-9e0b-67ecc0a1269f,2027-01-01T09:11:40Z,2027-01-02T09:11:40Z,Select rendered elements by role and name.,https://github.com/help-me-mom/ng-mocks
 idea,fastled/fastled,streaming-jpeg-fragments,used,01a2d082-8437-7012-9bb1-039c10958276,2027-01-01T17:51:06Z,,Decode JPEGs from incoming fragments.,https://github.com/FastLED/FastLED
 idea,ng-select/ng-select,resolve-off-page-selection,used,01a2d082-c3c6-7712-8cae-b650bfb194f6,2027-01-01T17:01:06Z,,Resolve off-page values for ungrouped selects.,https://github.com/ng-select/ng-select/issues/1982
 idea,aws-amplify/amplify-cli,gen2-rollback-cognito-triggers,used,01a2d082-8eaa-7d60-8d97-c64fdd0b406e,2027-01-01T17:06:37Z,,Keep original Cognito triggers during Gen 2 rollback.,https://github.com/aws-amplify/amplify-cli/issues/15022
@@ -3179,3 +3178,4 @@ idea,psf/requests,conditional-stream-resume,reserved,01a2d442-da10-7941-bd93-7f9
 idea,gookit/config,tagged-interface-binding,reserved,01a2d435-0e42-7c91-a21d-34d1c5db9d6f,2027-01-02T03:07:24Z,2027-01-03T03:07:24Z,Bind tagged records to registered Go interface variants.,https://github.com/gookit/config
 idea,foxglove/mcap,filter-windows-around-topic-events,reserved,01a2d3ec-d99a-7510-8808-79bd37c7b1de,2027-01-02T06:13:33Z,2027-01-03T06:13:33Z,Filter MCAP by time windows around topic events.,https://github.com/foxglove/mcap
 idea,module-federation/core,metro-remote-image-sources,reserved,01a2d1ad-37a9-7a82-9cb2-06998f7340dd,2027-01-02T06:16:41Z,2027-01-03T06:16:41Z,Load production Metro images alongside each remote.,https://github.com/module-federation/core
+idea,help-me-mom/ng-mocks,ngmocks-by-role-selector,reserved,01a2d082-a462-70c1-9e0b-67ecc0a1269f,2027-01-02T06:17:11Z,2027-01-03T06:17:11Z,Select rendered elements by role and name.,https://github.com/help-me-mom/ng-mocks
