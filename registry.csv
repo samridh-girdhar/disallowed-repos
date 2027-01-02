@@ -1,4 +1,5 @@
 kind,repository,subject,status,owner,updated_at,expires_at,reason,source
+idea,openlawlibrary/pygls,client-editor-snapshot-sync,reserved,01a2d3fb-81f9-7f11-b8b6-f536bc723989,2027-01-02T01:23:11Z,2027-01-03T01:23:11Z,Sync editor snapshots through the language client.,https://github.com/openlawlibrary/pygls/issues/480
 idea,emersion/go-imap,server-thread-references-and-orderedsubject,reserved,01a2d3fb-6655-7db3-b264-1ea1412095b5,2027-01-02T01:22:22Z,2027-01-03T01:22:22Z,Thread matching messages on the IMAP server.,https://github.com/emersion/go-imap/issues/498
 idea,mbrt/gmailctl,rename-managed-labels-by-id,reserved,01a2d3fb-5d34-79a2-a993-76b41cd0476b,2027-01-02T01:22:18Z,2027-01-03T01:22:18Z,Rename Gmail labels by ID.,https://github.com/mbrt/gmailctl
 idea,haraldk/twelvemonkeys,psd-raster-layer-sequence-writing,reserved,01a2d3ed-0686-7800-92aa-27fd84702257,2027-01-02T01:07:13Z,2027-01-03T01:07:13Z,Write editable PSD layers using ImageIO sequences.,https://github.com/haraldk/TwelveMonkeys/issues/724
